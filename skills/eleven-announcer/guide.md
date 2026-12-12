@@ -39,7 +39,7 @@ Ask before any action with real side effects: spending funds, sending messages, 
 
 ### 4. Script the walkthrough (approval gate)
 
-Scaffold the production: `node skills/aomi-video-kit/scripts/new.mjs deliverables/videos/<slug> --walkthrough`. It copies `walkthrough.mjs`, `compositor.html` and `kit/` (the brand kit: fonts, title card, subtitles, outro, voice settings; see `skills/aomi-video-kit/SKILL.md`). Write `META` (title, subtitle, eyebrow, link) and the `STEPS`. One step is one thing the viewer should notice, with one voice line. Format details are in `references/walkthrough.md`.
+Scaffold the production: `node skills/aomi-video-kit/scripts/new.mjs deliverables/videos/<slug> --walkthrough`. It copies `walkthrough.mjs`, `compositor.html` and `kit/` (the brand kit: fonts, title card, subtitles, outro, voice settings; see `skills/aomi-video-kit/guide.md`). Write `META` (title, subtitle, eyebrow, link) and the `STEPS`. One step is one thing the viewer should notice, with one voice line. Format details are in `references/walkthrough.md`.
 
 Show the user a table (step → what happens on screen → voice line) and wait for approval. Narration changes are cheap now and costly after voicing.
 
