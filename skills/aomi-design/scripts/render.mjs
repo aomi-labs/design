@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Renders each post of an iso-posts page to a 1920×1080 PNG and checks its layout.
+// Renders each post of an aomi-design page to a 1920×1080 PNG and checks its layout.
 //
 //   node render.mjs <posts.html> <outdir> name1 name2 …      → <outdir>/post-1-name1.png, post-2-name2.png, …
 //

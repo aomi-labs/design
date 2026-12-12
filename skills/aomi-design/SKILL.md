@@ -1,7 +1,10 @@
 ---
-name: iso-posts
-description: Turn a Mermaid diagram (architecture, flowchart, sequence) into a cute isometric "cube" banner for X or LinkedIn, in Aomi's style. A one-line serif headline, one mono line, and a small three.js scene of icon cubes on platforms, glass sandboxes, pipes and trees, with the aomi labs lockup. Use this whenever someone wants to post, share or announce something that already exists as a Mermaid diagram, architecture sketch or flow, or asks for a "banner", "post image", "social graphic", "X image", "cover image" or "something postable" from a diagram, PR, doc or idea. Also use it for one-off hand-built iso scenes in the same style, and for re-exporting or tweaking existing iso posts, even if they don't say "isometric" or "Mermaid". For narrated videos use slide-to-video; for chain-verified demo videos use demo-director.
+name: aomi-design
+description: Create Aomi social graphics, isometric banners and static visuals from diagrams or product ideas.
 ---
+
+Use the design checkout for brand assets and run the commands below from its root.
+
 
 # Iso posts: Mermaid → postable cube banner
 
@@ -13,8 +16,8 @@ There are three steps: **convert** the diagram into a spec, **edit** the spec (t
 
 ```bash
 mkdir -p deliverables/posts/<slug>
-cp skills/iso-posts/assets/iso-template.html deliverables/posts/<slug>/posts.html
-node skills/iso-posts/scripts/mermaid-to-spec.mjs diagram1.mmd [diagram2.mmd …] > deliverables/posts/<slug>/posts.js
+cp skills/aomi-design/assets/iso-template.html deliverables/posts/<slug>/posts.html
+node skills/aomi-design/scripts/mermaid-to-spec.mjs diagram1.mmd [diagram2.mmd …] > deliverables/posts/<slug>/posts.js
 ```
 
 Each diagram becomes one post (`?n=1`, `?n=2`, …). The converter understands `flowchart`/`graph` (shapes, edge labels, `&`, subgraphs, `class`) and `sequenceDiagram` (participants, actors, messages). It lays nodes out left to right across the banner, each on its own plinth (rows stack downward, and chains of 8+ fold into a snake), and guesses each node's icon and colour from its words (wallet → wallet, sign or key → key, model or agent → sparkle, user → person, revert or fail → rose ✕, Solana → green, db or state → cylinder, …). A Mermaid diagram pasted into chat works too: save it to a `.mmd` file first.
@@ -40,7 +43,7 @@ The full spec format, the kit and per-node overrides (`s`, `tagY`, positions) ar
 ## 3. Render and check
 
 ```bash
-node skills/iso-posts/scripts/render.mjs deliverables/posts/<slug>/posts.html deliverables/posts/<slug> name1 name2 …
+node skills/aomi-design/scripts/render.mjs deliverables/posts/<slug>/posts.html deliverables/posts/<slug> name1 name2 …
 ```
 
 This writes `post-1-name1.png`, … and checks each post for:

@@ -1,8 +1,3 @@
----
-name: eleven-announcer
-description: Record a narrated walkthrough video of a feature we just shipped. Claude explores the deployed app live, scripts the walkthrough, replays it in a browser with a visible cursor and zooms, and voices it with the team's ElevenLabs voice, adding subtitles, a branded title card and an Aomi outro. Use this whenever someone has deployed or finished something with a UI and wants to show it off or explain it, e.g. "record a demo of the new fuzzer", "make a walkthrough video of the dashboard we shipped", "announce this feature with a voice-over", "screen-record how to use X", "make a loom-style video of the PR", even if they don't mention ElevenLabs or recording. For chain-verified Aomi agent demos use demo-director; for explaining a slide deck use slide-to-video.
----
-
 # Eleven Announcer
 
 Show what we shipped, explained by a voice that walks the viewer through it the way a teammate would at their desk. The finished video is:

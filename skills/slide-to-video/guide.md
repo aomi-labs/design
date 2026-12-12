@@ -1,8 +1,3 @@
----
-name: slide-to-video
-description: Turn an Aomi slide deck (or one research slide, or a research post) into a narrated explainer film. A 3D world the camera flies through, with one station per slide, flattening into clean 2D diagrams wherever a concept needs explaining. ElevenLabs voice-over is pinned word-by-word to the animation, with burned-in subtitles, an .srt and a synthesized music bed. Use this whenever someone wants to make a video, film, explainer, animation, clip or "video version" of a deck, talk, slide, research article or concept walkthrough. Also use for adding or fixing voice-over, narration or subtitles on such a film, or for re-cutting or re-timing an existing deck film, even if they don't say "slides". For announcement, launch or partnership promos without a deck to teach from, use make-aomi-video instead.
----
-
 # Slide to Video
 
 Make an explainer that *teaches* what a deck says. The viewer should understand the mechanism by the end, not just have seen it move. Three ideas carry the whole method:

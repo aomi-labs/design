@@ -1,8 +1,3 @@
----
-name: aomi-video-kit
-description: The one source of truth for how every Aomi video looks and sounds, and the scripts that apply it. Use before voicing, rendering, mixing or checking any Aomi video, in this repo or another one (a teammate's agent making a recap, an update, a demo). It fixes the team voice and its ElevenLabs settings, the fonts, the colours, the title card, the subtitles, the outro lockup, the music bed, the loudness and the delivery format. The story itself comes from slide-to-video (explain a deck), eleven-announcer (walk through a shipped feature) or make-aomi-video (a campaign); each of those renders through this kit.
----
-
 # Aomi video kit
 
 Every Aomi video is the same voice, the same type, the same ending and the same beat, whoever's agent makes it. The kit is `kit.json` (the values), `kit.css` + `kit.js` (the look, copied into each production) and `scripts/` (voice, music, render, mix, check). Nothing brand is written in a film by hand.

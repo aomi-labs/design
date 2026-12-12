@@ -1,8 +1,3 @@
----
-name: make-aomi-video
-description: Create Aomi announcement, launch, partnership, ecosystem, product-demo, and social videos from a concept, campaign brief, reference clip, or existing footage. Use when Codex needs to develop a video story with the user, build a moving HTML storyboard, turn approved shots into a browser animation, capture key frames, render frame sequences, or produce long and short video deliverables under an Aomi design repository.
----
-
 # Make Aomi Video
 
 Create a bespoke story for the subject, then reuse the production workflow. Do not force every video into an API, partner, architecture, or product-demo narrative.

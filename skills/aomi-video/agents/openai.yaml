@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aomi Video"
+  short_description: "Produce Aomi launch videos, narrated explainers and recorded wa"
+  default_prompt: "Use $aomi-video to produce Aomi launch videos, narrated explainers and recorded walkthroughs using the shared video kit."
