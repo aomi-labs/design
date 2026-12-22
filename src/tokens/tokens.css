@@ -43,20 +43,20 @@
     /* Paper, ink and cobalt-tinted panels. */
     --aomi-cool-0: #ffffff;
     --aomi-cool-50: #faf6ee;
-    --aomi-cool-100: #f1ece5;
+    --aomi-cool-100: #f0e8e0;
     --aomi-cool-200: #d9d5cf;
     --aomi-cool-300: #c6bfb8;
-    --aomi-cool-400: #bfb9ba;
-    --aomi-cool-500: #675f62;
+    --aomi-cool-400: #c4b8b8;
+    --aomi-cool-500: #5c5257;
     --aomi-cool-600: #544b51;
-    --aomi-cool-700: #434353;
+    --aomi-cool-700: #4a4758;
     --aomi-cool-800: #2d2d3d;
-    --aomi-cool-900: #201f2b;
+    --aomi-cool-900: #201d27;
     --aomi-cool-950: #1c171d;
-    --aomi-cool-150: #e5ded7;
-    --aomi-cool-650: #504e60;
-    --aomi-cool-750: #343444;
-    --aomi-cool-850: #272635;
+    --aomi-cool-150: #dbd0c7;
+    --aomi-cool-650: #514c5c;
+    --aomi-cool-750: #3c3948;
+    --aomi-cool-850: #2e2c3b;
 
     /* ---- Neutral ramp (warm, paper-tinted) ------------------------------ */
     --aomi-neutral-0: #ffffff;
@@ -73,10 +73,10 @@
     --aomi-neutral-950: #120e13;
 
     /* ---- Status --------------------------------------------------------- */
-    --aomi-success-500: #176c49;
+    --aomi-success-500: #146344;
     --aomi-success-subtle: #e4f3ec; /* "Open access" badge fill */
-    --aomi-warning-500: #835000;
-    --aomi-danger-500: #a83247;
+    --aomi-warning-500: #804a08;
+    --aomi-danger-500: #9f2d43;
     --aomi-info-500: #233d69;
 
     /* ---- Typography ----------------------------------------------------- */
@@ -180,7 +180,7 @@
     --aomi-accent-interactive: var(--aomi-sky-500);
     --aomi-state-hover: var(--aomi-cool-150);
     --aomi-state-hover-raised: var(--aomi-cool-150);
-    --aomi-danger-strong: #b8394a;
+    --aomi-danger-strong: #922239;
     --aomi-on-danger: #ffffff;
     --aomi-card-tinted: var(--aomi-sky-100);
   }
@@ -215,14 +215,14 @@
     --aomi-state-hover: var(--aomi-cool-700);
     --aomi-state-hover-raised: var(--aomi-cool-700);
 
-    --aomi-success-500: #78d6a4;
+    --aomi-success-500: #79dbaf;
     --aomi-success-subtle: #18392e;
-    --aomi-warning-500: #f3c775;
-    --aomi-danger-500: #ff98a6;
+    --aomi-warning-500: #f2bf73;
+    --aomi-danger-500: #ff99a6;
     --aomi-danger-strong: #bd394e;
-    --aomi-info-500: #b9dcef;
+    --aomi-info-500: #82b5d1;
     --aomi-card-tinted: #293d59;
-    --aomi-glass-bg: rgba(39, 38, 53, 0.92);
+    --aomi-glass-bg: rgba(46, 44, 59, 0.92);
     --aomi-glass-border: rgba(250, 246, 238, 0.15);
     --aomi-glass-shadow: inset 0 1px 0 rgba(250, 246, 238, 0.08);
   }
