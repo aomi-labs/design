@@ -35,10 +35,10 @@ console.log('kit');
   const tokens = path.join(KIT_DIR, '../../src/tokens/tokens.css');
   if (fs.existsSync(tokens)) {
     const t = fs.readFileSync(tokens, 'utf8'), tok = n => t.match(new RegExp(`--aomi-${n}:\\s*(#[0-9a-f]{6})`, 'i'))?.[1]?.toLowerCase();
-    const pairs = { ink: 'cool-950', paper: 'neutral-50', white: 'cool-0', sky: 'sky-500', 'sky-400': 'sky-400', 'sky-300': 'sky-300', rose: 'pink-500', success: 'success-500', warning: 'warning-500', danger: 'danger-500' };
+    const pairs = { ink: 'cool-950', paper: 'neutral-50', white: 'cool-0', sky: 'sky-500', 'sky-deep': 'sky-500', pearl: 'pink-100', blush: 'pink-300', 'sky-400': 'sky-400', 'sky-300': 'sky-300', rose: 'pink-500', success: 'success-500', warning: 'warning-500', danger: 'danger-500' };
     for (const n of Object.keys(KIT.colors)) { const src = pairs[n] || (n.startsWith('cool-') ? n : null); if (!src) continue;
-      const v = tok(src); if (v && v !== KIT.colors[n]) fail(`kit ${n} ${KIT.colors[n]} drifted from tokens.css --aomi-${src} ${v}`); }
-    ok('colours match src/tokens/tokens.css');
+      const v = tok(src); if (v !== KIT.colors[n]) fail(`kit ${n} ${KIT.colors[n]} drifted from tokens.css --aomi-${src} ${v}`); }
+    if (!fails) ok('colours match src/tokens/tokens.css');
   }
 }
 

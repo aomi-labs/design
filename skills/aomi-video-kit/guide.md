@@ -6,10 +6,10 @@ Every Aomi video is the same voice, the same type, the same ending and the same 
 |---|---|---|
 | Voice | ElevenLabs voice `sWsBiVcjjowceAScTnu3`, `eleven_multilingual_v2`, stability .5 / similarity .75 / style 0, seed 7, about 2.5 words a second | `kit.json` → `voice.mjs` |
 | Type | PT Serif headlines, Geist body and subtitles, Geist Mono labels, Source Serif 4 wordmark | `kit.css` |
-| Colour | ink on paper, sky for ours / passed / active, rose for failed, cool greys for structure; mirrors `src/tokens/tokens.css` | `kit.css`, checked by `check.mjs` |
-| Title card | eyebrow with a sky dot, serif headline, one-line subtitle, 3.4 s | `kit.js` `K.title` |
+| Colour | ink on paper, cobalt for actions, coral for a single decorative detail, labeled status colors for outcomes; mirrors `src/tokens/tokens.css` | `kit.css`, checked by `check.mjs` |
+| Title card | eyebrow with a coral dot, serif headline, one-line subtitle, 3.4 s | `kit.js` `K.title` |
 | Subtitles | white Geist 34 px on a dark box, bottom centre, one sentence per cue, split past 58 characters | `kit.js` + `subtitles.mjs` |
-| Outro | paper veil, the mark + "aomi" wordmark, the title, the link, 4.6 s; the video ends on it | `kit.js` `K.outro` |
+| Outro | paper horizon, cobalt mark and "aomi" wordmark, the title, the link, 4.6 s; the video ends on it | `kit.js` `K.outro` |
 | Music | D, 100 bpm, Dadd9 → Bm7 → Gmaj7 → A per scene, plucked arpeggio, the two-note chime as the logo appears | `music.mjs` on `synth.mjs` |
 | Mix | voice on top, music ducked under it, −16 LUFS | `finish.mjs` |
 | Delivery | 1920×1080, 30 fps, H.264 crf 18, plus a preview under 30 MB; X caps at 2:20 | `finish.mjs`, `check.mjs` |
