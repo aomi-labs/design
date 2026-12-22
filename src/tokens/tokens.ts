@@ -9,17 +9,17 @@
 
 export const colors = {
   pink: {
-    50: "#fdf2f7",
-    100: "#fbe4ef",
-    200: "#f6cbdd",
-    300: "#efa6c5",
-    400: "#e77ba6",
-    500: "#df5d90",
-    600: "#c8527f",
-    700: "#a64668",
-    800: "#843a54",
-    900: "#642e41",
-    950: "#45202e",
+    50: "#fff5ef",
+    100: "#f4e3d9",
+    200: "#f1d1c7",
+    300: "#e6b7ae",
+    400: "#e99887",
+    500: "#e87868",
+    600: "#bf554a",
+    700: "#963b37",
+    800: "#743435",
+    900: "#522b30",
+    950: "#371e23",
   },
   /** @deprecated Retired — use `sky` for accents; kept for back-compat only. */
   lilac: {
@@ -30,34 +30,38 @@ export const colors = {
     400: "#b9a3c1",
     500: "#9c83a8",
   },
-  /** Sky — the brand accent: interactive states, selected fills, tints. */
+  /** Cyan at 300, orbital blue at 400 and cobalt at 500. */
   sky: {
-    50: "#f1f7fc",
-    100: "#e2eef8",
-    200: "#cfe1f3",
-    300: "#aecbe8",
-    400: "#7facd6",
-    500: "#5288c2",
+    50: "#eff5f9",
+    100: "#dcebf4",
+    200: "#c1dbea",
+    300: "#82b5d1",
+    400: "#416ca3",
+    500: "#233d69",
   },
-  /** Tailwind "zinc" — the exact ramp the portal chat (shadcn) is built on. */
+  /** Paper, ink and cobalt-tinted panels. */
   cool: {
     0: "#ffffff",
-    50: "#fafafa",
-    100: "#f4f4f5",
-    200: "#e4e4e7",
-    300: "#d4d4d8",
-    400: "#a1a1aa",
-    500: "#71717a",
-    600: "#52525b",
-    700: "#3f3f46",
-    800: "#27272a",
-    900: "#18181b",
-    950: "#09090b",
+    50: "#faf6ee",
+    100: "#f0e8e0",
+    150: "#dbd0c7",
+    200: "#d9d5cf",
+    300: "#c6bfb8",
+    400: "#c4b8b8",
+    500: "#5c5257",
+    600: "#544b51",
+    650: "#514c5c",
+    700: "#4a4758",
+    750: "#3c3948",
+    800: "#2d2d3d",
+    850: "#2e2c3b",
+    900: "#201d27",
+    950: "#1c171d",
   },
   neutral: {
     0: "#ffffff",
-    50: "#fcf7f6",
-    100: "#f5efed",
+    50: "#faf6ee",
+    100: "#f4e3d9",
     200: "#e9e1df",
     300: "#d5cbc8",
     400: "#a99f9c",
@@ -65,14 +69,14 @@ export const colors = {
     600: "#5b5350",
     700: "#423b39",
     800: "#2a2523",
-    900: "#1a1614",
-    950: "#100d0c",
+    900: "#1c171d",
+    950: "#120e13",
   },
   status: {
-    success: "#2e9e6b",
-    warning: "#d9982b",
-    danger: "#d2495b",
-    info: "#416cac",
+    success: "#146344",
+    warning: "#804a08",
+    danger: "#9f2d43",
+    info: "#233d69",
   },
 } as const;
 
@@ -122,16 +126,15 @@ export const radii = {
   lg: "1rem",
   xl: "1.5rem",
   "2xl": "2rem",
-  composer: "1.875rem",
+  composer: "1.5rem",
   pill: "9999px",
 } as const;
 
 export const shadows = {
-  sm: "0 1px 2px rgba(26, 22, 20, 0.06)",
-  md: "0 4px 16px rgba(26, 22, 20, 0.08)",
-  lg: "0 12px 40px rgba(26, 22, 20, 0.12)",
-  glass:
-    "inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 6px 24px rgba(26, 22, 20, 0.12)",
+  sm: "0 1px 2px rgba(28, 23, 29, 0.04)",
+  md: "0 4px 16px rgba(28, 23, 29, 0.06)",
+  lg: "0 12px 40px rgba(28, 23, 29, 0.1)",
+  glass: "inset 0 1px 0 rgba(255, 255, 255, 0.55)",
 } as const;
 
 export const motion = {

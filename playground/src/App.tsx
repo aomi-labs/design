@@ -176,61 +176,57 @@ function LandingReference() {
       </div>
 
       {/* Themed mirror — flips with the page via semantic tokens. */}
-      <div className="flex flex-col gap-6 rounded-2xl border border-border bg-surface p-6">
-        {/* Hero panel: frosted composer over the pink → blue backdrop (dimmed in dark). */}
-        <div className="rounded-2xl bg-[linear-gradient(135deg,var(--aomi-pink-100)_0%,var(--aomi-cool-100)_45%,var(--aomi-sky-500)_100%)] p-8 dark:bg-[linear-gradient(135deg,var(--aomi-pink-900)_0%,var(--aomi-cool-900)_45%,var(--aomi-sky-500)_100%)]">
-          <div className="mx-auto max-w-2xl rounded-2xl bg-surface p-4 shadow-lg">
-            {/* The composer */}
-            <div className="flex flex-col gap-3 rounded-composer border border-[var(--aomi-composer-border)] bg-[var(--aomi-composer-bg)] p-3 backdrop-blur-glass">
-              {/* 2×2 suggestion grid */}
-              <div className="grid grid-cols-2 gap-2">
-                {SUGGESTIONS.map((s) => (
-                  <div
-                    key={s.title}
-                    className="rounded-xl border border-border bg-bg-subtle px-4 py-3"
-                  >
-                    <div className="text-[13px] font-medium text-ink">
-                      {s.title}
-                    </div>
-                    <div className="text-[12px] text-ink-muted">{s.sub}</div>
-                  </div>
-                ))}
-              </div>
-
-              {/* Input line (static placeholder) */}
-              <div className="px-2 pt-1 text-[15px] text-ink-muted">
-                Send a message…
-              </div>
-
-              {/* Toolbar: selects + circular send */}
-              <div className="flex items-center gap-2 px-1">
-                {["ETH · Solana Mainnet", "Auto", "All Apps"].map((label) => (
-                  <span
-                    key={label}
-                    className="inline-flex items-center gap-1 rounded-pill border border-border px-3 py-1 text-[13px] text-ink"
-                  >
-                    {label}
-                    <span className="text-ink-muted">⌄</span>
-                  </span>
-                ))}
-                <span
-                  className="ml-auto inline-flex h-9 w-9 items-center justify-center rounded-pill bg-primary text-[var(--aomi-text-on-brand)]"
-                  aria-hidden="true"
+      <div className="flex flex-col gap-6 rounded-xl border border-border bg-surface p-6">
+        <div className="mx-auto w-full max-w-2xl">
+          <div className="flex flex-col gap-3 rounded-composer border border-[var(--aomi-composer-border)] bg-[var(--aomi-composer-bg)] p-3">
+            {/* 2×2 suggestion grid */}
+            <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+              {SUGGESTIONS.map((s) => (
+                <div
+                  key={s.title}
+                  className="rounded-xl border border-border bg-bg-subtle px-4 py-3"
                 >
-                  <SendArrow />
-                </span>
-              </div>
+                  <div className="text-[13px] font-medium text-ink">
+                    {s.title}
+                  </div>
+                  <div className="text-[12px] text-ink-muted">{s.sub}</div>
+                </div>
+              ))}
             </div>
 
-            {/* Dashed connect affordances */}
-            <div className="mt-4 flex gap-2">
-              <span className="rounded-pill border border-dashed border-border bg-bg-subtle px-5 py-2 text-[13px] font-medium text-ink-muted">
-                EVM Connect
-              </span>
-              <span className="rounded-pill border border-dashed border-border bg-bg-subtle px-5 py-2 text-[13px] font-medium text-ink-muted">
-                SOL Connect
+            {/* Input line (static placeholder) */}
+            <div className="px-2 pt-1 text-[15px] text-ink-muted">
+              Send a message…
+            </div>
+
+            {/* Toolbar: selects + circular send */}
+            <div className="flex flex-wrap items-center gap-2 px-1">
+              {["ETH · Solana Mainnet", "Auto", "All Apps"].map((label) => (
+                <span
+                  key={label}
+                  className="inline-flex items-center gap-1 rounded-pill border border-border px-3 py-1 text-[13px] text-ink"
+                >
+                  {label}
+                  <span className="text-ink-muted">⌄</span>
+                </span>
+              ))}
+              <span
+                className="ml-auto inline-flex h-9 w-9 items-center justify-center rounded-pill bg-primary text-[var(--aomi-text-on-brand)]"
+                aria-hidden="true"
+              >
+                <SendArrow />
               </span>
             </div>
+          </div>
+
+          {/* Dashed connect affordances */}
+          <div className="mt-4 flex gap-2">
+            <span className="rounded-pill border border-dashed border-border bg-bg-subtle px-5 py-2 text-[13px] font-medium text-ink-muted">
+              EVM Connect
+            </span>
+            <span className="rounded-pill border border-dashed border-border bg-bg-subtle px-5 py-2 text-[13px] font-medium text-ink-muted">
+              SOL Connect
+            </span>
           </div>
         </div>
 
@@ -252,14 +248,12 @@ function LandingReference() {
           </p>
         </div>
 
-        {/* App cards: flat / pink-tinted alternating, 32px radius */}
+        {/* App cards: flat / pink-tinted alternating, 16px radius */}
         <div className="grid gap-4 sm:grid-cols-3">
           {APPS.map((app, i) => (
             <Card
               key={app.name}
               variant={i % 2 === 1 ? "tinted-pink" : "flat"}
-              className={i % 2 === 1 ? "dark:bg-pink-900" : "dark:bg-surface"}
-              radius="2xl"
               padding="lg"
             >
               <div className="flex gap-2">
@@ -300,20 +294,20 @@ export function App() {
             {/* Logo lockup — Source Serif 4 SemiBold. Swatches stay fixed
                 light/ink in both themes; each pins its own logo color. */}
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-              <div className="flex items-center justify-center rounded-2xl border border-cool-200 bg-cool-0 px-8 py-10 text-cool-950">
-                <Logo size={44} />
+              <div className="flex items-center justify-center rounded-lg border border-cool-200 bg-cool-0 px-8 py-10 text-sky-500">
+                <Logo className="text-inherit dark:text-inherit" size={44} />
               </div>
-              <div className="flex items-center justify-center rounded-2xl border border-cool-800 bg-cool-950 px-8 py-10 text-cool-0">
-                <Logo size={44} />
+              <div className="flex items-center justify-center rounded-lg border border-cool-800 bg-cool-950 px-8 py-10 text-cool-50">
+                <Logo className="text-inherit dark:text-inherit" size={44} />
               </div>
             </div>
             {/* Company signature — "aomi labs" lockup, light + ink */}
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-              <div className="flex items-center justify-center rounded-2xl border border-cool-200 bg-cool-0 px-8 py-10 text-cool-950">
-                <Logo size={44} text="aomi labs" />
+              <div className="flex items-center justify-center rounded-lg border border-cool-200 bg-cool-0 px-8 py-10 text-sky-500">
+                <Logo className="text-inherit dark:text-inherit" size={44} text="aomi labs" />
               </div>
-              <div className="flex items-center justify-center rounded-2xl border border-cool-800 bg-cool-950 px-8 py-10 text-cool-0">
-                <Logo size={44} text="aomi labs" />
+              <div className="flex items-center justify-center rounded-lg border border-cool-800 bg-cool-950 px-8 py-10 text-cool-50">
+                <Logo className="text-inherit dark:text-inherit" size={44} text="aomi labs" />
               </div>
             </div>
             {/* Mark-only, size ramp — inherits the themed text color */}
@@ -503,9 +497,9 @@ export function App() {
                 <Badge variant="success">Open access</Badge>
               </div>
               <CardHeader className="mt-3">
-                <CardTitle>Tinted card (sky)</CardTitle>
+                <CardTitle>Tinted card (blue)</CardTitle>
                 <CardDescription>
-                  The card-tinted role — sky-200.
+                  The card-tinted role uses the selected row fill.
                 </CardDescription>
               </CardHeader>
             </Card>
@@ -517,7 +511,7 @@ export function App() {
               <CardHeader className="mt-3">
                 <CardTitle>Pink pop card</CardTitle>
                 <CardDescription>
-                  Decorative pink-100 fill — marketing tiles, never states.
+                  Decorative pearl fill — marketing tiles, never states.
                 </CardDescription>
               </CardHeader>
             </Card>
@@ -546,14 +540,14 @@ export function App() {
 
         <Section title="Chat surface">
           {/* Portal chat — empty/welcome state: centered greeting, icon
-              suggestions, clean composer. Monochrome, mirrors apps/portal. */}
-          <div className="mx-auto flex h-[540px] w-full flex-col overflow-hidden rounded-2xl border border-border bg-surface">
+              suggestions, clean composer. Mirrors apps/portal. */}
+          <div className="mx-auto flex h-[540px] w-full flex-col overflow-hidden rounded-xl border border-border bg-surface">
             <div className="flex flex-1 flex-col items-center justify-center px-4">
               <div className="w-full max-w-xl px-4">
-                <div className="text-2xl font-medium text-[var(--aomi-welcome-title)]">
+                <div className="font-display text-2xl text-[var(--aomi-welcome-title)]">
                   Hello there!
                 </div>
-                <div className="text-2xl text-[var(--aomi-welcome-subtitle)]">
+                <div className="font-display text-2xl text-[var(--aomi-welcome-subtitle)]">
                   How can I help you today?
                 </div>
               </div>
@@ -561,7 +555,7 @@ export function App() {
                 {SUGGESTIONS.map((s, i) => (
                   <div
                     key={s.title}
-                    className="group flex w-full flex-col items-start gap-0.5 rounded-2xl border border-border px-4 py-3 text-left transition-colors hover:bg-bg-subtle"
+                    className="group flex w-full flex-col items-start gap-0.5 rounded-lg border border-border px-4 py-3 text-left transition-colors hover:bg-bg-subtle"
                   >
                     <span className="flex items-start gap-2 text-sm leading-tight text-ink">
                       <Ic

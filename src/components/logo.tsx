@@ -27,11 +27,11 @@ export const Logo = React.forwardRef<HTMLSpanElement, LogoProps>(
       ref={ref}
       role="img"
       aria-label={title ?? (wordmark ? text : "Aomi")}
-      className={cn("inline-flex items-center", className)}
+      className={cn("inline-flex items-center text-sky-500 dark:text-cool-50", className)}
       style={{ gap: `${size * 0.34}px` }}
       {...props}
     >
-      <Brandmark size={size} className="shrink-0" aria-hidden />
+      <Brandmark size={size} className="shrink-0 text-inherit dark:text-inherit" aria-hidden />
       {wordmark ? (
         <span
           aria-hidden

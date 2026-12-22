@@ -11,7 +11,7 @@ export interface BrandmarkProps extends React.SVGAttributes<SVGSVGElement> {
 /**
  * The Aomi brand mark — an open crescent with a nested "eye" ring.
  * Paths fill with `currentColor`, so it inherits `text-*` and inverts
- * with the theme (ink in light, near-white in dark). Source of truth:
+ * with the theme (cobalt in light, paper in dark). Source of truth:
  * `assets/logo/aomi-mark.svg`.
  */
 export const Brandmark = React.forwardRef<SVGSVGElement, BrandmarkProps>(
@@ -26,7 +26,7 @@ export const Brandmark = React.forwardRef<SVGSVGElement, BrandmarkProps>(
       role={title ? "img" : undefined}
       aria-label={title || undefined}
       aria-hidden={title ? undefined : true}
-      className={cn(className)}
+      className={cn("text-sky-500 dark:text-cool-50", className)}
       {...props}
     >
       {title ? <title>{title}</title> : null}

@@ -8,8 +8,8 @@ const inputVariants = cva(
     "placeholder:text-[var(--aomi-text-subtle)]",
     "bg-[var(--aomi-surface)] border border-[var(--aomi-border)]",
     "transition-[border-color,box-shadow] duration-base ease-standard",
-    "outline-none focus-visible:border-[var(--aomi-primary)]",
-    "focus-visible:ring-2 focus-visible:ring-[var(--aomi-ring)]/40",
+    "outline-none focus-visible:border-[var(--aomi-ring)]",
+    "focus-visible:ring-2 focus-visible:ring-[var(--aomi-ring)]",
     "disabled:cursor-not-allowed disabled:opacity-60",
   ].join(" "),
   {

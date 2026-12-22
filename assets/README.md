@@ -13,7 +13,10 @@ Photographic / generated brand imagery for Aomi, pulled from the shared Drive (`
 
 | file | what it is |
 |------|-----------|
-| `logo/aomi-mark.svg` | Brand mark — open crescent with a nested "eye" ring, 362×362 viewBox, fill `#050505`. Source: Figma `Aomi-Team-Library` (node `3335-513`). |
+| `logo/aomi-mark.svg` | Brand mark — open crescent with a nested "eye" ring, 362×362 viewBox, cobalt `#233D69` on light. Source: Figma `Aomi-Team-Library` (node `3335-513`). |
+| `logo/aomi-mark-dark.svg` | Same paths in paper `#FAF6EE` for dark backgrounds. |
+
+Use the same color for the wordmark and mark. Keep both clear of spheres, orbits and other artwork.
 
 ## Images
 

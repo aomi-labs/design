@@ -97,8 +97,7 @@ const preset = {
         warning: "var(--aomi-warning-500)",
         danger: "var(--aomi-danger-500)",
         info: "var(--aomi-info-500)",
-        // Landing roles (match aomi.dev) — cool, flat. Near-black primary
-        // uses the cool-950 ramp; semantic `ink` stays the text role above.
+        // Landing roles
         "landing-bg": "var(--aomi-landing-bg)",
         "landing-text": "var(--aomi-landing-text)",
         "landing-muted": "var(--aomi-landing-muted)",

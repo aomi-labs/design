@@ -5,9 +5,7 @@ import { cn } from "../lib/utils";
 /**
  * Button — the signature Aomi control.
  *
- * Defaults to a fully-rounded "liquid glass" pill: soft translucent fill,
- * inner highlight, and a gentle lift on hover. Variants cover the common
- * action hierarchy; `glass` is the hero treatment used on the landing surface.
+ * Defaults to a flat ink pill.
  */
 const buttonVariants = cva(
   [
@@ -26,7 +24,7 @@ const buttonVariants = cva(
         // Near-black "ink" CTA — flat, the site's primary action.
         primary:
           "bg-[var(--aomi-primary)] text-[var(--aomi-text-on-brand)] hover:bg-[var(--aomi-primary-hover)] active:bg-[var(--aomi-primary-active)]",
-        // Sky accent CTA — the interactive accent with on-brand text.
+        // Accent CTA — the interactive accent with on-brand text.
         accent:
           "bg-[var(--aomi-accent-interactive)] text-[var(--aomi-text-on-brand)] hover:bg-[var(--aomi-accent-hover)] active:bg-[var(--aomi-accent-active)]",
         glass:
@@ -39,7 +37,7 @@ const buttonVariants = cva(
         connect:
           "border border-dashed border-[var(--aomi-border-strong)] bg-[var(--aomi-bg-subtle)] text-[var(--aomi-text-muted)] hover:text-[var(--aomi-text)] hover:border-[var(--aomi-text-muted)]",
         danger:
-          "bg-[var(--aomi-danger-500)] text-white hover:brightness-110 active:brightness-95",
+          "bg-[var(--aomi-danger-strong)] text-[var(--aomi-on-danger)] hover:brightness-90 active:brightness-95",
       },
       size: {
         sm: "h-8 px-3 text-sm",
@@ -83,7 +81,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         {loading && (
           <span
             aria-hidden="true"
-            className="h-4 w-4 animate-spin rounded-pill border-2 border-current border-r-transparent"
+            className="h-4 w-4 motion-safe:animate-spin rounded-pill border-2 border-current border-r-transparent"
           />
         )}
         {children}
