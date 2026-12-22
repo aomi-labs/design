@@ -1,104 +1,83 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600&amp;family=PT+Serif&amp;display=swap">
 <title>Aomi design system &#8212; component inventory</title>
 <style>
+  /* Keep standalone fallbacks in sync with src/tokens/tokens.css. */
   :root {
-    /* Every value below reads from src/tokens/tokens.css when this page is
-       rendered inside the design system; the literal is the standalone
-       fallback so the file also works opened on its own. Keep them in sync —
-       tokens.css is the source of truth. */
-    --bg: var(--aomi-bg, #ffffff);
-    --surface: var(--aomi-cool-50, #fafafa);
-    --surface-2: var(--aomi-surface-2, #f4f4f5);
+    --bg: var(--aomi-bg, #faf6ee);
+    --surface: var(--aomi-surface, #ffffff);
+    --surface-2: var(--aomi-surface-2, #f0e8e0);
     --raised: var(--aomi-surface-raised, #ffffff);
-    --border: var(--aomi-border, #e4e4e7);
-    --fg: var(--aomi-text, #09090b);
-    --muted: var(--aomi-text-muted, #71717a);
-    --accent: var(--aomi-accent-interactive, #5288c2);
-    --accent-strong: var(--aomi-info-500, #416cac);
-    --accent-subtle: var(--aomi-sky-100, #e2eef8);
+    --border: var(--aomi-border, #d9d5cf);
+    --fg: var(--aomi-text, #1c171d);
+    --muted: var(--aomi-text-muted, #5c5257);
+    --accent: var(--aomi-accent-interactive, #233d69);
+    --accent-strong: var(--aomi-info-500, #233d69);
+    --accent-subtle: var(--aomi-accent-subtle, #dcebf4);
     --on-accent: var(--aomi-text-on-brand, #ffffff);
-    --hover: var(--aomi-state-hover-raised, #e9e9ec);
-    --pink: var(--aomi-pink-500, #df5d90);
-    --danger-strong: var(--aomi-danger-strong, #b8394a);
+    --hover: var(--aomi-state-hover-raised, #dbd0c7);
+    --pink: var(--aomi-pink-500, #e87868);
+    --danger: var(--aomi-danger-500, #9f2d43);
+    --danger-strong: var(--aomi-danger-strong, #922239);
     --on-danger: var(--aomi-on-danger, #ffffff);
-    --ring: var(--aomi-ring, #5288c2);
-    --accent-tint: var(--aomi-accent-tint, color-mix(in srgb, #5288c2 10%, transparent));
-    --accent-outline: var(--aomi-accent-outline, color-mix(in srgb, #5288c2 45%, transparent));
-    --overlay-border: var(--aomi-overlay-border, color-mix(in srgb, #71717a 30%, transparent));
-    --warning: var(--aomi-warning-500, #d9982b);
-    --success: var(--aomi-success-500, #1f8558);
-  }
-  @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]) {
-      --bg: var(--aomi-bg, #09090b);
-      --surface: var(--aomi-cool-900, #18181b);
-      --surface-2: var(--aomi-surface-2, #2e2e33);
-      --raised: var(--aomi-surface-raised, #202024);
-      --border: var(--aomi-border, #3f3f46);
-      --fg: var(--aomi-text, #fafafa);
-      --muted: var(--aomi-text-muted, #a1a1aa);
-      --accent: var(--aomi-accent-interactive, #7facd6);
-      --accent-strong: var(--aomi-sky-500, #5288c2);
-      --accent-subtle: #28354a;
-      --on-accent: var(--aomi-text-on-brand, #09090b);
-      --hover: var(--aomi-state-hover-raised, #4a4a52);
-      --success: var(--aomi-success-500, #35b37b);
-      --pink: var(--aomi-pink-400, #e77ba6);
-      --danger-strong: var(--aomi-danger-strong, #c34255);
-      --on-danger: var(--aomi-on-danger, #ffffff);
-      --ring: var(--aomi-ring, #7facd6);
-      --accent-tint: var(--aomi-accent-tint, color-mix(in srgb, #7facd6 10%, transparent));
-      --accent-outline: var(--aomi-accent-outline, color-mix(in srgb, #7facd6 45%, transparent));
-      --overlay-border: var(--aomi-overlay-border, color-mix(in srgb, #a1a1aa 30%, transparent));
-    }
-  }
-  :root[data-theme="light"] {
-    /* Every value below reads from src/tokens/tokens.css when this page is
-       rendered inside the design system; the literal is the standalone
-       fallback so the file also works opened on its own. Keep them in sync —
-       tokens.css is the source of truth. */
-    --bg: var(--aomi-bg, #ffffff);
-    --surface: var(--aomi-cool-50, #fafafa);
-    --surface-2: var(--aomi-surface-2, #f4f4f5);
-    --raised: var(--aomi-surface-raised, #ffffff);
-    --border: var(--aomi-border, #e4e4e7);
-    --fg: var(--aomi-text, #09090b);
-    --muted: var(--aomi-text-muted, #71717a);
-    --accent: var(--aomi-accent-interactive, #5288c2);
-    --accent-strong: var(--aomi-info-500, #416cac);
-    --accent-subtle: var(--aomi-sky-100, #e2eef8);
-    --on-accent: var(--aomi-text-on-brand, #ffffff);
-    --hover: var(--aomi-state-hover-raised, #e9e9ec);
-    --pink: var(--aomi-pink-500, #df5d90);
-    --danger-strong: var(--aomi-danger-strong, #b8394a);
-    --on-danger: var(--aomi-on-danger, #ffffff);
-    --ring: var(--aomi-ring, #5288c2);
-    --accent-tint: var(--aomi-accent-tint, color-mix(in srgb, #5288c2 10%, transparent));
-    --accent-outline: var(--aomi-accent-outline, color-mix(in srgb, #5288c2 45%, transparent));
-    --overlay-border: var(--aomi-overlay-border, color-mix(in srgb, #71717a 30%, transparent));
-    --warning: var(--aomi-warning-500, #d9982b);
-    --success: var(--aomi-success-500, #1f8558);
+    --warning: var(--aomi-warning-500, #804a08);
+    --success: var(--aomi-success-500, #146344);
+    --ring: var(--aomi-ring, #233d69);
+    --accent-tint: var(--aomi-accent-tint, color-mix(in srgb, #233d69 12%, transparent));
+    --accent-outline: var(--aomi-accent-outline, color-mix(in srgb, #233d69 45%, transparent));
+    --overlay-border: var(--aomi-overlay-border, color-mix(in srgb, #5c5257 30%, transparent));
   }
   :root[data-theme="dark"] {
-    --bg: var(--aomi-bg, #09090b);
-    --surface: var(--aomi-cool-900, #18181b);
-    --surface-2: var(--aomi-surface-2, #2e2e33);
-    --raised: var(--aomi-surface-raised, #202024);
-    --border: var(--aomi-border, #3f3f46);
-    --fg: var(--aomi-text, #fafafa);
-    --muted: var(--aomi-text-muted, #a1a1aa);
-    --accent: var(--aomi-accent-interactive, #7facd6);
-    --accent-strong: var(--aomi-sky-500, #5288c2);
-    --accent-subtle: #28354a;
-    --on-accent: var(--aomi-text-on-brand, #09090b);
-    --hover: var(--aomi-state-hover-raised, #4a4a52);
-    --success: var(--aomi-success-500, #35b37b);
-    --pink: var(--aomi-pink-400, #e77ba6);
-    --danger-strong: var(--aomi-danger-strong, #c34255);
+    --bg: var(--aomi-bg, #1c171d);
+    --surface: var(--aomi-surface, #201d27);
+    --surface-2: var(--aomi-surface-2, #3c3948);
+    --raised: var(--aomi-surface-raised, #2e2c3b);
+    --border: var(--aomi-border, #514c5c);
+    --fg: var(--aomi-text, #faf6ee);
+    --muted: var(--aomi-text-muted, #c4b8b8);
+    --accent: var(--aomi-accent-interactive, #82b5d1);
+    --accent-strong: var(--aomi-info-500, #82b5d1);
+    --accent-subtle: var(--aomi-accent-subtle, #293d59);
+    --on-accent: var(--aomi-text-on-brand, #1c171d);
+    --hover: var(--aomi-state-hover-raised, #4a4758);
+    --pink: var(--aomi-pink-400, #e99887);
+    --danger: var(--aomi-danger-500, #ff99a6);
+    --danger-strong: var(--aomi-danger-strong, #bd394e);
     --on-danger: var(--aomi-on-danger, #ffffff);
-    --ring: var(--aomi-ring, #7facd6);
-    --accent-tint: var(--aomi-accent-tint, color-mix(in srgb, #7facd6 10%, transparent));
-    --accent-outline: var(--aomi-accent-outline, color-mix(in srgb, #7facd6 45%, transparent));
-    --overlay-border: var(--aomi-overlay-border, color-mix(in srgb, #a1a1aa 30%, transparent));
+    --warning: var(--aomi-warning-500, #f2bf73);
+    --success: var(--aomi-success-500, #79dbaf);
+    --ring: var(--aomi-ring, #82b5d1);
+    --accent-tint: var(--aomi-accent-tint, color-mix(in srgb, #82b5d1 12%, transparent));
+    --accent-outline: var(--aomi-accent-outline, color-mix(in srgb, #82b5d1 45%, transparent));
+    --overlay-border: var(--aomi-overlay-border, color-mix(in srgb, #c4b8b8 30%, transparent));
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+      --bg: var(--aomi-bg, #1c171d);
+      --surface: var(--aomi-surface, #201d27);
+      --surface-2: var(--aomi-surface-2, #3c3948);
+      --raised: var(--aomi-surface-raised, #2e2c3b);
+      --border: var(--aomi-border, #514c5c);
+      --fg: var(--aomi-text, #faf6ee);
+      --muted: var(--aomi-text-muted, #c4b8b8);
+      --accent: var(--aomi-accent-interactive, #82b5d1);
+      --accent-strong: var(--aomi-info-500, #82b5d1);
+      --accent-subtle: var(--aomi-accent-subtle, #293d59);
+      --on-accent: var(--aomi-text-on-brand, #1c171d);
+      --hover: var(--aomi-state-hover-raised, #4a4758);
+      --pink: var(--aomi-pink-400, #e99887);
+      --danger: var(--aomi-danger-500, #ff99a6);
+      --danger-strong: var(--aomi-danger-strong, #bd394e);
+      --on-danger: var(--aomi-on-danger, #ffffff);
+      --warning: var(--aomi-warning-500, #f2bf73);
+      --success: var(--aomi-success-500, #79dbaf);
+      --ring: var(--aomi-ring, #82b5d1);
+      --accent-tint: var(--aomi-accent-tint, color-mix(in srgb, #82b5d1 12%, transparent));
+      --accent-outline: var(--aomi-accent-outline, color-mix(in srgb, #82b5d1 45%, transparent));
+      --overlay-border: var(--aomi-overlay-border, color-mix(in srgb, #c4b8b8 30%, transparent));
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -110,7 +89,7 @@
     --t-display: 30px;   /* h1, PT Serif */
     --t-section: 19px;   /* h2, PT Serif */
     --t-lead: 13px;      /* deck under the title */
-    --t-body: 12px;      /* table prose, recipes, gaps */
+    --t-body: 12px;      /* table prose and recipes */
     --t-meta: 11px;      /* secondary names, footnote */
     --t-micro: 10px;     /* uppercase labels, column heads, captions */
     --t-code: 10px;      /* token chips, inline code */
@@ -122,7 +101,7 @@
     margin: 0;
     background: var(--bg);
     color: var(--fg);
-    font: var(--t-body)/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font: var(--t-body)/1.55 "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   }
   .wrap { max-width: 1140px; margin: 0 auto; padding: 48px 28px 72px; }
 
@@ -136,21 +115,21 @@
     margin: 0 0 10px; text-wrap: balance;
   }
   .sub { color: var(--muted); font-size: var(--t-lead); line-height: 1.6; max-width: 76ch; margin: 0 0 6px; text-wrap: pretty; }
-  .sub code { font: var(--t-code) ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--fg); background: var(--surface-2); border-radius: 6px; padding: 1px 6px; }
+  .sub code { font: var(--t-code) "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--fg); background: var(--surface-2); border-radius: 6px; padding: 1px 6px; }
 
   h2 {
     font-family: "PT Serif", Georgia, serif; font-weight: 400; font-size: var(--t-section);
     margin: 48px 0 14px; letter-spacing: -0.01em;
   }
-  h2 .count { color: var(--muted); font-size: var(--t-meta); font-family: -apple-system, sans-serif; }
+  h2 .count { color: var(--muted); font-size: var(--t-meta); font-family: "Geist", -apple-system, sans-serif; }
 
   /* Palette legend */
   .palette { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 26px 0 0; }
-  .swatch { display: flex; align-items: center; gap: 7px; font: var(--t-code) ui-monospace, Menlo, monospace; color: var(--muted); }
+  .swatch { display: flex; align-items: center; gap: 7px; font: var(--t-code) "Geist Mono", ui-monospace, Menlo, monospace; color: var(--muted); }
   .swatch i { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--border); display: inline-block; }
 
   /* Tables */
-  .scroller { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; }
+  .scroller { overflow-x: auto; border: 1px solid var(--border); border-radius: 16px; }
   table { border-collapse: collapse; width: 100%; min-width: 980px; }
   thead th {
     text-align: left; font-size: var(--t-micro); font-weight: 600; letter-spacing: var(--track-micro);
@@ -160,7 +139,7 @@
   }
   tbody td { padding: 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
   tbody tr:last-child td { border-bottom: none; }
-  td.num { font: var(--t-code) ui-monospace, Menlo, monospace; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.num { font: var(--t-code) "Geist Mono", ui-monospace, Menlo, monospace; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
 
   .cname { font-weight: 600; font-size: var(--t-lead); letter-spacing: -0.005em; }
   .aka { color: var(--muted); font-size: var(--t-meta); line-height: 1.4; margin-top: 3px; }
@@ -169,12 +148,12 @@
 
   .tokens { display: flex; flex-wrap: wrap; gap: 4px; max-width: 340px; }
   .tk {
-    font: var(--t-code)/1.3 ui-monospace, SFMono-Regular, Menlo, monospace;
+    font: var(--t-code)/1.3 "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
     color: var(--fg); background: var(--surface-2);
     border: 1px solid var(--border); border-radius: 999px; padding: 4px 8px; white-space: nowrap;
   }
   .tk.a { color: var(--accent-strong); border-color: var(--accent-outline); background: var(--accent-tint); }
-  .tk.p { color: var(--danger-strong); border-color: color-mix(in srgb, var(--danger-strong) 40%, transparent); background: color-mix(in srgb, var(--danger-strong) 9%, transparent); }
+  .tk.p { color: var(--danger); border-color: color-mix(in srgb, var(--danger-strong) 40%, transparent); background: color-mix(in srgb, var(--danger-strong) 9%, transparent); }
   .tk.warn { color: var(--warning); border-color: color-mix(in srgb, var(--warning) 45%, transparent); background: color-mix(in srgb, var(--warning) 9%, transparent); }
 
   /* ---- Specimens (live, flat, aomi recipes) ---- */
@@ -190,19 +169,19 @@
   .chev { color: var(--muted); font-size: 10px; }
   .menu {
     min-width: 150px; border: 1px solid var(--overlay-border);
-    background: var(--raised); border-radius: 12px; padding: 4px; overflow: hidden;
+    background: var(--raised); border-radius: 16px; padding: 4px; overflow: hidden;
   }
   .menu .item { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 32px; padding: 0 10px; border-radius: 8px; font-size: 12px; color: var(--muted); }
   .menu .item.sel { background: var(--accent-subtle); color: var(--fg); font-weight: 500; }
   .menu .item.hov { background: var(--hover); }
 
-  .mini-table { border: 1px solid var(--border); border-radius: 12px; overflow: hidden; min-width: 210px; font-size: 12px; }
+  .mini-table { border: 1px solid var(--border); border-radius: 16px; overflow: hidden; min-width: 210px; font-size: 12px; }
   .mini-table .h, .mini-table .t { background: var(--surface); }
   .mini-table .h { font-size: 9px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); font-weight: 600; }
   .mini-table > div { display: grid; grid-template-columns: 1fr 64px; padding: 6px 12px; border-bottom: 1px solid var(--border); }
   .mini-table > div:last-child { border-bottom: none; }
   .mini-table .r + .r { }
-  .mini-table .amt { text-align: right; font-family: ui-monospace, Menlo, monospace; }
+  .mini-table .amt { text-align: right; font-family: "Geist Mono", ui-monospace, Menlo, monospace; }
   .mini-table .t { font-weight: 600; }
 
   .badge {
@@ -258,7 +237,7 @@
   .cmd-trigger .chev { color: var(--muted); font-size: 9px; }
 
   .cmd {
-    width: 244px; border-radius: 12px; overflow: hidden;
+    width: 244px; border-radius: 16px; overflow: hidden;
     border: 1px solid var(--overlay-border);
     background: var(--raised);
   }
@@ -304,7 +283,7 @@
   .modal-scrim { background: color-mix(in srgb, #000 50%, transparent); padding: 18px 14px; }
   .modal {
     background: var(--raised); border: 1px solid var(--border);
-    border-radius: 16px; overflow: hidden;
+    border-radius: 24px; overflow: hidden;
   }
   .modal-head {
     display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
@@ -325,7 +304,7 @@
   }
   .modal-row {
     display: flex; align-items: center; gap: 10px; padding: 8px 10px;
-    border: 1px solid var(--border); border-radius: 12px; font-size: 12px;
+    border: 1px solid var(--border); border-radius: 16px; font-size: 12px;
   }
   .modal-row.sel { background: var(--accent-subtle); border-color: transparent; }
   .modal-foot {
@@ -435,26 +414,9 @@
     background: var(--surface-2); color: var(--fg); font-size: 11px; line-height: 1.35;
   }
 
-  /* Recipes + gaps */
+  /* Recipes */
   .recipes td:first-child { font-weight: 600; font-size: var(--t-body); white-space: nowrap; }
   .recipes td { font-size: var(--t-body); line-height: 1.5; }
-  .gaps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
-  .gaps li {
-    display: flex; gap: 12px; align-items: baseline;
-    border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
-    padding: 12px 16px; font-size: var(--t-body); line-height: 1.5;
-  }
-  .gaps .flag {
-    flex-shrink: 0; font-size: var(--t-micro); font-weight: 600; letter-spacing: var(--track-micro); text-transform: uppercase;
-    color: var(--warning); border: 1px solid color-mix(in srgb, var(--warning) 45%, transparent);
-    background: color-mix(in srgb, var(--warning) 8%, transparent);
-    border-radius: 999px; padding: 2px 8px; white-space: nowrap;
-  }
-  .gaps .flag.ok {
-    color: var(--success); border-color: color-mix(in srgb, var(--success) 45%, transparent);
-    background: color-mix(in srgb, var(--success) 8%, transparent);
-  }
-  .gaps code { font: var(--t-code) ui-monospace, Menlo, monospace; background: var(--surface-2); border-radius: 6px; padding: 1px 5px; }
 
   .footnote { color: var(--muted); font-size: var(--t-meta); line-height: 1.5; margin-top: 36px; }
 
@@ -482,6 +444,21 @@
   :root[data-theme="dark"] .theme-switch .sun { display: none; }
   :root[data-theme="dark"] .theme-switch .moon { display: flex; }
 
+  @media (max-width: 720px) {
+    .wrap { padding: 48px 18px; }
+    table { min-width: 0; }
+    thead { display: none; }
+    tbody, tr, td { display: block; }
+    tr { padding: 14px; border-bottom: 1px solid var(--border); }
+    tbody td { border: 0; padding: 4px 0; }
+    td.num { float: right; }
+    td.anatomy, .tokens { max-width: none; }
+    .recipes td:first-child { white-space: normal; }
+    .scroller { background: var(--raised); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .theme-switch .knob { transition: none; }
+  }
 </style>
 
 <button class="theme-switch" id="themeSwitch" type="button" role="switch" aria-label="Toggle light / dark theme">
@@ -489,9 +466,9 @@
 </button>
 
 <div class="wrap">
-  <p class="eyebrow">Aomi &#183; settings redesign</p>
+  <p class="eyebrow">Aomi &#183; design system</p>
   <h1>Component &amp; token inventory</h1>
-  <p class="sub">The component layer of the design system: what each part is called, the tokens it is built from, and the rules that decide between them. Every value reads from <code>src/tokens/tokens.css</code>. The playground next door (<code>index.html</code>) is the live component example; this page is the reference.</p>
+  <p class="sub">The component layer of the design system: what each part is called, the tokens it is built from, and the rules that decide between them. Standalone colors mirror <code>src/tokens/tokens.css</code>. The playground next door (<code>index.html</code>) is the live component example; this page is the reference.</p>
   <p class="sub">All specimens below are live CSS built from the same <code>aomi-*</code> tokens &#8212; flip your theme to check both grounds.</p>
 
   <div class="palette">
@@ -505,7 +482,7 @@
     <span class="swatch"><i style="background:var(--accent)"></i>accent</span>
     <span class="swatch"><i style="background:var(--accent-strong)"></i>accent-strong</span>
     <span class="swatch"><i style="background:var(--accent-subtle)"></i>accent-subtle</span>
-    <span class="swatch"><i style="background:var(--pink)"></i>pink</span>
+    <span class="swatch"><i style="background:var(--pink)"></i>coral</span>
     <span class="swatch"><i style="background:var(--danger-strong)"></i>danger-strong</span>
   </div>
 
@@ -529,7 +506,7 @@
             <div class="cname">Select / dropdown menu</div>
             <div class="aka">menu button &#183; popover listbox</div>
           </td>
-          <td class="anatomy">Pill select trigger with chevron; popover listbox on the raised surface; checkmark as selected-item indicator. Rows are inset pills, not full-bleed bands &#8212; the same highlight shape as the session list and the searchable select (&#8470;14). Hover is one step off the menu surface. <span class="m">Orange ring in the screenshot is the browser's default focus outline &#8212; see gap &#8470;1.</span></td>
+          <td class="anatomy">Pill select trigger with chevron; popover listbox on the raised surface; checkmark as selected-item indicator. Rows are inset pills, not full-bleed bands &#8212; the same highlight shape as the session list and the searchable select (&#8470;14). Hover is one step off the menu surface.</td>
           <td>
             <div class="tokens">
               <span class="tk">border-aomi-border</span>
@@ -1039,17 +1016,7 @@
     </table>
   </div>
 
-  <h2>Gaps <span class="count">&#183; all closed</span></h2>
-  <ul class="gaps">
-    <li><span class="flag ok">Closed</span><span><strong>Focus ring.</strong> <code>--aomi-ring</code> now exists and a single <code>:focus-visible</code> rule lives in the widget theme, wrapped in <code>:where()</code> so it adds no specificity and any component can still override it. Nothing falls through to the browser&#39;s default outline.</span></li>
-    <li><span class="flag ok">Closed</span><span><strong>Accent gradient.</strong> &#34;Sign to authorize&#34; is the flat blue solid in the button ramp. No gradients remain anywhere.</span></li>
-    <li><span class="flag ok">Closed</span><span><strong>Alpha tints.</strong> The recurring opacities are tokens: <code>--aomi-accent-tint</code> (fills), <code>--aomi-accent-outline</code> (borders), <code>--aomi-overlay-border</code> (menu and tooltip hairlines). 15 ad-hoc <code>/10</code>, <code>/40</code>, <code>/50</code>, <code>/30</code> utilities were replaced; none remain in the redesigned surfaces.</span></li>
-    <li><span class="flag ok">Closed</span><span><strong>Selection has one grammar</strong>, split by size rather than by component. Pill-sized controls take the solid accent fill (segments, filter chips). Card- and row-sized selection takes <code>accent-subtle</code> with an accent icon or indicator (mode cards, nav rows, menu rows, modal rows) &#8212; a solid fill at that scale is a wall of colour. Neutral greys no longer signal &#34;chosen&#34; anywhere.</span></li>
-    <li><span class="flag ok">Closed</span><span><strong>The shadcn seam.</strong> The <code>aomi-*</code> tokens now live in <code>@aomi-labs/widget-lib</code> (<code>themes/default.css</code>), so every consumer resolves them identically and the portal no longer keeps its own copy. The session panel and thread list speak <code>aomi-*</code> throughout &#8212; no <code>muted-foreground</code>, <code>bg-muted/60</code> or <code>border-border/30</code> left in either file.</span></li>
-    <li><span class="flag ok">Closed</span><span><strong>The registry surfaces are refitted.</strong> The chat composer is on &#8470;12 &#8212; <code>rounded-2xl</code> on <code>bg-aomi-surface</code>, 13px field, 32px ink send circle. The wallet sheet is on the &#8470;15 shell: flat 50% scrim with no blur, <code>bg-aomi-raised</code> panel at <code>rounded-2xl</code>, no shadow or ring, and the standard 32px circular close. Its interior rows are still shadcn-vocabulary and are the next sweep &#8212; the shell is what &#8470;15 defines.</span></li>
-  </ul>
-
-  <p class="footnote">Compiled Jul 25, 2026 &#183; portal worktree <code>settings-redesign</code> &#183; specimens use the identical light/dark token values as <code>apps/portal/src/app/globals.css</code>.</p>
+  <p class="footnote">Check both palettes in the <a href="theme-audit.html" class="link-acc">theme audit</a>.</p>
 </div>
 
 <script>
