@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 380" width="1440" height="380">
+  <title>The observatory</title>
+  <desc>A pearl rises over a blue horizon. A coral bead follows a fine loop of lace.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".24">
+      <stop stop-color="#faf6ee"/>
+      <stop offset=".26" stop-color="#f4e3d9"/>
+      <stop offset=".55" stop-color="#a7bed4"/>
+      <stop offset=".85" stop-color="#416ca3"/>
+      <stop offset="1" stop-color="#233d69"/>
+    </linearGradient>
+    <radialGradient id="dawn" cx=".28" cy="1" r=".7">
+      <stop stop-color="#fffefd"/>
+      <stop offset=".42" stop-color="#ffdcce" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#e6b7ae" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="earth" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".035" stop-color="#f4e3d9"/>
+      <stop offset=".16" stop-color="#82b5d1"/>
+      <stop offset=".49" stop-color="#416ca3"/>
+      <stop offset="1" stop-color="#233d69"/>
+    </linearGradient>
+    <radialGradient id="nacre" cx=".36" cy=".25" r=".78">
+      <stop stop-color="#fff"/>
+      <stop offset=".23" stop-color="#fff5df"/>
+      <stop offset=".43" stop-color="#caebe9"/>
+      <stop offset=".67" stop-color="#e8c1be"/>
+      <stop offset=".85" stop-color="#718db7"/>
+      <stop offset=".97" stop-color="#f4e3d9"/>
+      <stop offset="1" stop-color="#fffdf3"/>
+    </radialGradient>
+    <radialGradient id="glint" cx=".2" cy=".36" r=".8">
+      <stop stop-color="#fff"/>
+      <stop offset=".16" stop-color="white" stop-opacity=".6"/>
+      <stop offset=".6" stop-color="white" stop-opacity="0"/>
+      <stop offset=".92" stop-color="#ffdfca" stop-opacity=".56"/>
+      <stop offset="1" stop-color="#ffefd9" stop-opacity=".12"/>
+    </radialGradient>
+    <radialGradient id="signal" cx=".31" cy=".25" r=".78">
+      <stop stop-color="#fff5d8"/>
+      <stop offset=".3" stop-color="#ffad85"/>
+      <stop offset=".7" stop-color="#e87868"/>
+      <stop offset=".9" stop-color="#b7443c"/>
+      <stop offset="1" stop-color="#ffdcac"/>
+    </radialGradient>
+    <g id="pearl">
+      <circle r="130" fill="url(#nacre)"/>
+      <circle r="130" fill="url(#glint)"/>
+      <ellipse cx="-68" cy="-77" rx="14" ry="7" transform="rotate(-32 -68 -77)" fill="#fff" opacity=".8"/>
+    </g>
+    <path id="thread" d="M-490 0a490 64 0 1 0 980 0a490 64 0 1 0-980 0Z"/>
+    <g id="lace" fill="none" stroke="#fff9eb">
+      <use href="#thread"/>
+      <use href="#thread" transform="scale(.985 .91)"/>
+      <use href="#thread" transform="scale(.97 .82)"/>
+      <use href="#thread" transform="scale(.955 .73)"/>
+      <use href="#thread" transform="scale(.94 .64)"/>
+      <use href="#thread" transform="scale(.925 .55)"/>
+      <use href="#thread" transform="scale(1.03 1.22)" stroke-width="4" stroke-linecap="round" stroke-dasharray=".1 9"/>
+    </g>
+    <g id="orbit" fill="none" stroke="#faf6ee">
+      <ellipse rx="420" ry="123" transform="rotate(12)"/>
+      <ellipse rx="385" ry="145" transform="rotate(-26)"/>
+      <use href="#lace" transform="rotate(-10)"/>
+    </g>
+    <clipPath id="near"><rect x="-512" width="1024" height="100"/></clipPath>
+    <path id="star" d="M0-15Q0 0 13 0Q0 0 0 15Q0 0-13 0Q0 0 0-15" fill="#faf6ee"/>
+    <g id="stars" fill="#faf6ee">
+      <use href="#star"/>
+      <circle cx="23" cy="-12" r="2"/><circle cx="-85" cy="33" r="2.2"/>
+      <circle cx="-41" cy="-42" r="1.5"/><circle cx="57" cy="73" r="1.4"/>
+      <circle cx="129" cy="20" r="1.8"/><circle cx="218" cy="-13" r="1.4"/>
+      <circle cx="-118" cy="-8" r="1.2"/><circle cx="91" cy="-24" r="1"/>
+    </g>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1440v380H0z"/>
+  <path fill="url(#dawn)" d="M0 0h1440v380H0z"/>
+  <use href="#stars" transform="translate(1210 74)"/>
+  <use href="#stars" transform="translate(974 274) scale(.8)"/>
+  <use href="#stars" transform="translate(1335 217) scale(.52)"/>
+  <use href="#stars" transform="translate(516 63) scale(.74)"/>
+  <path id="horizon" fill="url(#earth)" d="M-20 394Q660 242 1460 365V450H-20Z"/>
+  <g transform="translate(752 168)">
+    <use href="#orbit" opacity=".78"/>
+    <use href="#pearl" transform="scale(1.06)"/>
+    <use href="#lace" transform="rotate(-10)" clip-path="url(#near)"/>
+    <use href="#pearl" transform="translate(-470 105) scale(.31)"/>
+    <use href="#pearl" transform="translate(337 -91) scale(.16)"/>
+    <circle cx="217" cy="20" r="19" fill="url(#signal)"/>
+    <circle cx="-282" cy="-102" r="9" fill="url(#signal)"/>
+  </g>
+</svg>

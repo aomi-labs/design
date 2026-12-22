@@ -1,3 +1,4 @@
+import observatory from "../../assets/illustration/observatory.svg";
 import { useEffect, useState } from "react";
 import {
   Badge,
@@ -320,6 +321,22 @@ export function App() {
               ))}
             </div>
           </div>
+        </Section>
+
+        <Section title="Illustration">
+          <figure>
+            <img
+              src={observatory}
+              alt="A pearl above a blue horizon with a coral bead tracing an orbit"
+              width={1440}
+              height={380}
+              className="w-full rounded-lg"
+            />
+            <figcaption className="mt-3 text-sm text-ink-muted">
+              The observatory · Pearl for intent, thread for route, orbit for work in progress.
+              Keep this artwork in a hero or video, outside the controls.
+            </figcaption>
+          </figure>
         </Section>
 
         <LandingReference />

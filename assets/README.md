@@ -46,3 +46,11 @@ done
 ```
 
 Originals are the source of truth; re-pull from Drive if they change.
+
+## Illustration
+
+[The observatory](illustration/observatory.svg) is a self-contained, scalable hero. It has no type or logo. Keep the whole composition at its 1440 × 380 aspect ratio.
+
+For a new composition, inline the SVG once and reuse its groups with `<use href="#pearl" transform="translate(752 168)"/>`. The pearl, thread, lace and orbit share an origin at their center. The horizon spans the full canvas. The pearl represents intent, the thread represents a route and the orbit means work is in progress. Lace adds texture to the thread. See the [geometry guide](../README.md#geometry) for the other states.
+
+Use these forms in hero art, share images and film. Use the widget icon catalog for product rows.
