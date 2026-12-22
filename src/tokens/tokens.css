@@ -4,76 +4,64 @@
  * and by raw CSS. Every value is exposed as a CSS custom property so it can
  * be themed at runtime (light / dark) and overridden per surface.
  *
- * Brand: ink #09090B (primary) · sky #5288C2 (accent) · cool/pure-white
- *   surface. Pink (rosy #DF5D90) is the decorative brand pop (charts, badges,
- *   marketing tiles); the lilac ramp is retired and the warm paper ramp below
- *   is legacy (charts / back-compat).
+ * Ramp names are public API. The sky ramp now runs from mist to cobalt,
+ * pink from pearl to coral, and cool from paper to ink.
  * Fonts: PT Serif (display) · Geist (body) · Geist Mono (code)
  */
 
 @layer aomi.tokens {
   :root {
     /* ---- Brand ramps ---------------------------------------------------- */
-    /* Rosy pink — hue ~336° (softer rose, less salmon-red). */
-    --aomi-pink-50: #fdf2f7;
-    --aomi-pink-100: #fbe4ef;
-    --aomi-pink-200: #f6cbdd;
-    --aomi-pink-300: #efa6c5;
-    --aomi-pink-400: #e77ba6;
-    --aomi-pink-500: #df5d90;
-    --aomi-pink-600: #c8527f;
-    --aomi-pink-700: #a64668;
-    --aomi-pink-800: #843a54;
-    --aomi-pink-900: #642e41;
-    --aomi-pink-950: #45202e;
+    --aomi-pink-50: #fff5ef;
+    --aomi-pink-100: #f4e3d9;
+    --aomi-pink-200: #f1d1c7;
+    --aomi-pink-300: #e6b7ae;
+    --aomi-pink-400: #e99887;
+    --aomi-pink-500: #e87868;
+    --aomi-pink-600: #bf554a;
+    --aomi-pink-700: #963b37;
+    --aomi-pink-800: #743435;
+    --aomi-pink-900: #522b30;
+    --aomi-pink-950: #371e23;
 
     /* ---- Lilac ramp (RETIRED — kept for back-compat only; use sky) ------ */
     --aomi-lilac-50: #f6f3f7;
     --aomi-lilac-100: #efe9f1;
-    --aomi-lilac-200: #e3d8e6; /* signature card fill on aomi.dev */
+    --aomi-lilac-200: #e3d8e6;
     --aomi-lilac-300: #d3c2d8;
     --aomi-lilac-400: #b9a3c1;
     --aomi-lilac-500: #9c83a8;
 
     /* ---- Accent ramp ---------------------------------------------------- */
-    /* Sky — the brand accent: interactive states, selected fills, tints. */
-    --aomi-sky-50: #f1f7fc;
-    --aomi-sky-100: #e2eef8;
-    --aomi-sky-200: #cfe1f3;
-    --aomi-sky-300: #aecbe8;
-    --aomi-sky-400: #7facd6;
-    --aomi-sky-500: #5288c2;
+    --aomi-sky-50: #eff5f9;
+    --aomi-sky-100: #dcebf4;
+    --aomi-sky-200: #c1dbea;
+    --aomi-sky-300: #82b5d1;
+    --aomi-sky-400: #416ca3;
+    --aomi-sky-500: #233d69;
 
-    /* ---- Cool neutral ramp (matches the live landing surface) ----------- */
-    /* The live site is cool/pure white, not warm paper. Use these for the
-       landing/marketing surfaces; the warm ramp below stays for app chrome. */
-    /* Tailwind "zinc" — the exact ramp the portal chat (shadcn) is built on. */
+    /* Paper, ink and cobalt-tinted panels. */
     --aomi-cool-0: #ffffff;
-    --aomi-cool-50: #fafafa;
-    --aomi-cool-100: #f4f4f5;
-    --aomi-cool-200: #e4e4e7;
-    --aomi-cool-300: #d4d4d8;
-    --aomi-cool-400: #a1a1aa;
-    --aomi-cool-500: #71717a;
-    --aomi-cool-600: #52525b;
-    --aomi-cool-700: #3f3f46;
-    --aomi-cool-800: #27272a;
-    --aomi-cool-900: #18181b;
-    --aomi-cool-950: #09090b;
-    /* Off-ramp stops. Stock zinc jumps 900 → 800 → 700, which is too coarse for
-       dark mode: panel, fills-on-panel, hairline and hover all have to fit
-       between #18181b and #3f3f46, and snapping them to the same stop is what
-       made every divider invisible. `150` is the light-mode counterpart — it
-       gives hover somewhere to sit that isn't already surface-2. */
-    --aomi-cool-150: #e9e9ec;
-    --aomi-cool-650: #4a4a52;
-    --aomi-cool-750: #2e2e33;
-    --aomi-cool-850: #202024;
+    --aomi-cool-50: #faf6ee;
+    --aomi-cool-100: #f1ece5;
+    --aomi-cool-200: #d9d5cf;
+    --aomi-cool-300: #c6bfb8;
+    --aomi-cool-400: #bfb9ba;
+    --aomi-cool-500: #675f62;
+    --aomi-cool-600: #544b51;
+    --aomi-cool-700: #434353;
+    --aomi-cool-800: #2d2d3d;
+    --aomi-cool-900: #201f2b;
+    --aomi-cool-950: #1c171d;
+    --aomi-cool-150: #e5ded7;
+    --aomi-cool-650: #504e60;
+    --aomi-cool-750: #343444;
+    --aomi-cool-850: #272635;
 
     /* ---- Neutral ramp (warm, paper-tinted) ------------------------------ */
     --aomi-neutral-0: #ffffff;
-    --aomi-neutral-50: #fcf7f6;
-    --aomi-neutral-100: #f5efed;
+    --aomi-neutral-50: #faf6ee;
+    --aomi-neutral-100: #f4e3d9;
     --aomi-neutral-200: #e9e1df;
     --aomi-neutral-300: #d5cbc8;
     --aomi-neutral-400: #a99f9c;
@@ -81,15 +69,15 @@
     --aomi-neutral-600: #5b5350;
     --aomi-neutral-700: #423b39;
     --aomi-neutral-800: #2a2523;
-    --aomi-neutral-900: #1a1614;
-    --aomi-neutral-950: #100d0c;
+    --aomi-neutral-900: #1c171d;
+    --aomi-neutral-950: #120e13;
 
     /* ---- Status --------------------------------------------------------- */
-    --aomi-success-500: #2e9e6b;
+    --aomi-success-500: #176c49;
     --aomi-success-subtle: #e4f3ec; /* "Open access" badge fill */
-    --aomi-warning-500: #d9982b;
-    --aomi-danger-500: #d2495b;
-    --aomi-info-500: #416cac;
+    --aomi-warning-500: #835000;
+    --aomi-danger-500: #a83247;
+    --aomi-info-500: #233d69;
 
     /* ---- Typography ----------------------------------------------------- */
     --aomi-font-display: "PT Serif", ui-serif, Georgia, Cambria, serif;
@@ -137,23 +125,22 @@
     --aomi-space-12: 3rem;
     --aomi-space-16: 4rem;
 
-    /* ---- Radius (pill-first, for liquid-glass controls) ----------------- */
+    /* ---- Radius (pill controls, 16px cards, 24px shells) ----------------- */
     --aomi-radius-sm: 0.5rem;
     --aomi-radius-md: 0.75rem;
     --aomi-radius-lg: 1rem;
     --aomi-radius-xl: 1.5rem;
-    --aomi-radius-2xl: 2rem; /* 32px — landing cards (rounded-4xl on aomi.dev) */
-    --aomi-radius-composer: 1.875rem; /* 30px — the hero chat composer */
+    --aomi-radius-2xl: 2rem;
+    --aomi-radius-composer: 1.5rem;
     --aomi-radius-pill: 9999px;
 
-    /* ---- Elevation / liquid glass -------------------------------------- */
-    /* Cool-tinted and deliberately soft — the brand reads flat. */
-    --aomi-shadow-sm: 0 1px 2px rgba(13, 13, 15, 0.04);
-    --aomi-shadow-md: 0 4px 16px rgba(13, 13, 15, 0.06);
-    --aomi-shadow-lg: 0 12px 40px rgba(13, 13, 15, 0.1);
-    /* Frosted composer glass: cool, subtle, no drop shadow */
+    /* Elevation for floating menus. */
+    --aomi-shadow-sm: 0 1px 2px rgba(28, 23, 29, 0.04);
+    --aomi-shadow-md: 0 4px 16px rgba(28, 23, 29, 0.06);
+    --aomi-shadow-lg: 0 12px 40px rgba(28, 23, 29, 0.1);
+    /* Glass belongs only on the menu itself. */
     --aomi-glass-blur: 14px;
-    --aomi-glass-bg: rgba(255, 255, 255, 0.6);
+    --aomi-glass-bg: rgba(255, 255, 255, 0.92);
     --aomi-glass-border: rgba(255, 255, 255, 0.45);
     --aomi-glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55);
 
@@ -164,176 +151,106 @@
     --aomi-ease-standard: cubic-bezier(0.2, 0, 0, 1);
     --aomi-ease-emphasized: cubic-bezier(0.3, 0, 0, 1.2);
 
-    /* ---- Semantic roles (light theme) ----------------------------------- */
-    /* Cool, flat, editorial — matches the aomi.dev landing surface. */
-    --aomi-bg: var(--aomi-cool-0);
+    /* Light roles */
+    --aomi-bg: var(--aomi-cool-50);
     --aomi-bg-subtle: var(--aomi-cool-100);
     --aomi-surface: var(--aomi-cool-0);
     --aomi-surface-raised: var(--aomi-cool-0);
-    --aomi-overlay: rgba(13, 13, 15, 0.45);
+    --aomi-surface-2: var(--aomi-cool-100);
+    --aomi-overlay: rgba(28, 23, 29, 0.45);
 
     --aomi-text: var(--aomi-cool-950);
-    /* Secondary text — nav items, list labels: readable, clearly not primary. */
-    --aomi-text-secondary: var(--aomi-cool-700);
+    --aomi-text-secondary: var(--aomi-cool-600);
     --aomi-text-muted: var(--aomi-cool-500);
-    --aomi-text-subtle: var(--aomi-cool-400);
+    --aomi-text-subtle: var(--aomi-cool-500);
     --aomi-text-on-brand: var(--aomi-cool-0);
-
     --aomi-border: var(--aomi-cool-200);
     --aomi-border-strong: var(--aomi-cool-300);
 
-    /* Primary action is near-black "ink" (the site's main CTA), not pink. */
     --aomi-primary: var(--aomi-cool-950);
     --aomi-primary-hover: var(--aomi-cool-800);
     --aomi-primary-active: var(--aomi-cool-700);
     --aomi-primary-subtle: var(--aomi-cool-100);
-
-    /* Blue-forward: sky carries the everyday accent; lilac is retired.
-       Pink remains the decorative brand pop (charts, badges, marketing). */
-    --aomi-accent: var(--aomi-sky-300);
+    --aomi-accent: var(--aomi-sky-500);
     --aomi-accent-hover: var(--aomi-sky-400);
-    --aomi-accent-active: var(--aomi-sky-500);
+    --aomi-accent-active: #192d50;
     --aomi-accent-subtle: var(--aomi-sky-100);
-    /* Selected bars are solid accent with on-brand text. */
-    --aomi-accent-selected: var(--aomi-sky-500);
-    --aomi-accent-selected-text: var(--aomi-cool-0);
-    /* Interactive accent — focus rings, links, accent CTAs. */
+    --aomi-accent-selected: var(--aomi-sky-100);
+    --aomi-accent-selected-text: var(--aomi-sky-500);
     --aomi-accent-interactive: var(--aomi-sky-500);
-    /* Hover fill for items resting on cool-100 surfaces. */
-    --aomi-state-hover: var(--aomi-cool-200);
-    /* Hover for items on a WHITE / raised ground (menus, popovers, list rows).
-       state-hover is one step too heavy there — it reads as a selection.
-       cool-150 rather than cool-100, which *is* surface-2: anything already
-       filled with surface-2 (round icon buttons, chips) had no hover at all. */
+    --aomi-state-hover: var(--aomi-cool-150);
     --aomi-state-hover-raised: var(--aomi-cool-150);
-
-    /* Focus ring is the interactive accent, not a grey. A neutral ring is
-       nearly invisible on a cool surface, and this file already reserves
-       accent-interactive for "focus rings, links, accent CTAs". */
-    --aomi-ring: var(--aomi-accent-interactive);
-
-    /* ---- Tinted surfaces ------------------------------------------------ */
-    /* The accent-at-10% fill + accent-at-45% border pair recurs on chips,
-       tinted buttons and callouts; the overlay hairline is what menus and
-       tooltips sit behind. Tokens so component code never hand-rolls alpha. */
-    --aomi-accent-tint: color-mix(in srgb, var(--aomi-accent-interactive) 10%, transparent);
-    --aomi-accent-outline: color-mix(in srgb, var(--aomi-accent-interactive) 45%, transparent);
-    --aomi-overlay-border: color-mix(in srgb, var(--aomi-text-muted) 30%, transparent);
-
-    /* Destructive fills need a darker step than the text/outline red:
-       white on #d2495b is 4.3:1, which fails AA at control sizes. */
     --aomi-danger-strong: #b8394a;
     --aomi-on-danger: #ffffff;
-
-    /* Alias: the app surfaces call this surface-2. Same value as bg-subtle. */
-    --aomi-surface-2: var(--aomi-cool-100);
-
-    /* Chat surface — mirrors the portal (assistant-ui / shadcn zinc).
-       User turn: light "muted" bubble with dark text. Assistant turn: no
-       bubble — plain foreground text on the page. */
-    --aomi-chat-bg: var(--aomi-cool-0);
-    --aomi-chat-bubble-user: var(--aomi-cool-100);
-    --aomi-chat-bubble-user-text: var(--aomi-cool-950);
-    --aomi-chat-bubble-agent: transparent;
-    --aomi-chat-bubble-agent-text: var(--aomi-cool-950);
-    --aomi-chat-composer-bg: var(--aomi-cool-100);
-    --aomi-welcome-title: #52525b; /* cool-600 */
-    --aomi-welcome-subtitle: #a1a1aa; /* cool-400 */
-
-    /* ---- Landing roles (match aomi.dev) --------------------------------- */
-    /* Cool, flat, editorial — the marketing surface, distinct from app chrome.
-       Primary action here is near-black "ink", not pink. */
-    --aomi-ink: var(--aomi-cool-950);
-    --aomi-ink-hover: var(--aomi-cool-800);
-    --aomi-ink-text: var(--aomi-cool-0);
-    --aomi-landing-bg: var(--aomi-cool-0);
-    --aomi-landing-text: var(--aomi-cool-950);
-    --aomi-landing-muted: var(--aomi-cool-500);
-    --aomi-landing-border: var(--aomi-cool-200);
-    --aomi-card-tinted: var(--aomi-sky-200);
-
-    /* The hero composer: cool frosted panel, no shadow (flat) */
-    --aomi-composer-bg: rgba(255, 255, 255, 0.2);
-    --aomi-composer-border: rgba(255, 255, 255, 0.4);
+    --aomi-card-tinted: var(--aomi-sky-100);
   }
 
-  /* ---- Dark theme ------------------------------------------------------- */
   .dark,
   [data-theme="dark"] {
     --aomi-bg: var(--aomi-cool-950);
     --aomi-bg-subtle: var(--aomi-cool-900);
     --aomi-surface: var(--aomi-cool-900);
-    /* Was cool-800 — the same stop as border AND surface-2, so a hairline drawn
-       on a raised panel was the panel's own colour and every divider, table
-       rule and icon-button fill rendered at 1.00:1. */
     --aomi-surface-raised: var(--aomi-cool-850);
-    --aomi-overlay: rgba(0, 0, 0, 0.6);
-
+    --aomi-surface-2: var(--aomi-cool-750);
+    --aomi-overlay: rgba(28, 23, 29, 0.7);
     --aomi-text: var(--aomi-cool-50);
-    --aomi-text-secondary: var(--aomi-cool-300);
+    --aomi-text-secondary: var(--aomi-cool-200);
     --aomi-text-muted: var(--aomi-cool-400);
-    --aomi-text-subtle: var(--aomi-cool-500);
+    --aomi-text-subtle: var(--aomi-cool-400);
     --aomi-text-on-brand: var(--aomi-cool-950);
+    --aomi-border: var(--aomi-cool-650);
+    --aomi-border-strong: var(--aomi-cool-500);
 
-    /* The hairline has to clear every surface it lands on, panels included — on
-       dark it carries the structure that fills carry on light. */
-    --aomi-border: var(--aomi-cool-700);
-    --aomi-border-strong: var(--aomi-cool-600);
-
-    /* Inverted ink: primary becomes near-white on dark. */
-    --aomi-primary: var(--aomi-cool-0);
+    --aomi-primary: var(--aomi-cool-50);
     --aomi-primary-hover: var(--aomi-cool-100);
     --aomi-primary-active: var(--aomi-cool-200);
     --aomi-primary-subtle: var(--aomi-cool-800);
+    --aomi-accent: var(--aomi-sky-300);
+    --aomi-accent-hover: var(--aomi-sky-200);
+    --aomi-accent-active: var(--aomi-sky-100);
+    --aomi-accent-subtle: #293d59;
+    --aomi-accent-selected: #293d59;
+    --aomi-accent-selected-text: var(--aomi-cool-50);
+    --aomi-accent-interactive: var(--aomi-sky-300);
+    --aomi-state-hover: var(--aomi-cool-700);
+    --aomi-state-hover-raised: var(--aomi-cool-700);
 
-    --aomi-accent: var(--aomi-sky-400);
-    --aomi-accent-hover: var(--aomi-sky-300);
-    --aomi-accent-active: var(--aomi-sky-200);
-    /* A sky tint, not a grey: this fills the *selected* row, and at cool-800 it
-       neither read as selected against the panel nor carried the accent that
-       light's sky-100 does. */
-    --aomi-accent-subtle: #28354a;
-    --aomi-accent-selected: var(--aomi-sky-500);
-    --aomi-accent-selected-text: var(--aomi-cool-0);
-    --aomi-accent-interactive: var(--aomi-sky-400);
-    /* Hover must out-step its own ground — and now also stay clear of border
-       (cool-700), so a hover fill never swallows the hairline of its own row. */
-    --aomi-state-hover: var(--aomi-cool-650);
-    --aomi-state-hover-raised: var(--aomi-cool-650);
+    --aomi-success-500: #78d6a4;
+    --aomi-success-subtle: #18392e;
+    --aomi-warning-500: #f3c775;
+    --aomi-danger-500: #ff98a6;
+    --aomi-danger-strong: #bd394e;
+    --aomi-info-500: #b9dcef;
+    --aomi-card-tinted: #293d59;
+    --aomi-glass-bg: rgba(39, 38, 53, 0.92);
+    --aomi-glass-border: rgba(250, 246, 238, 0.15);
+    --aomi-glass-shadow: inset 0 1px 0 rgba(250, 246, 238, 0.08);
+  }
 
+  /* Resolve dependent values at each theme boundary, including nested dark panels. */
+  :root,
+  .dark,
+  [data-theme="dark"] {
     --aomi-ring: var(--aomi-accent-interactive);
-
-    --aomi-accent-tint: color-mix(in srgb, var(--aomi-accent-interactive) 10%, transparent);
+    --aomi-accent-tint: color-mix(in srgb, var(--aomi-accent-interactive) 12%, transparent);
     --aomi-accent-outline: color-mix(in srgb, var(--aomi-accent-interactive) 45%, transparent);
     --aomi-overlay-border: color-mix(in srgb, var(--aomi-text-muted) 30%, transparent);
-
-    /* Lifted so red carries on the dark ground; it had no dark override. */
-    --aomi-danger-500: #e2687a;
-    --aomi-danger-strong: #c34255;
-    --aomi-on-danger: #ffffff;
-
-    /* Fills that sit ON a panel — one step above surface-raised (cool-850). */
-    --aomi-surface-2: var(--aomi-cool-750);
-
-    --aomi-ink: var(--aomi-cool-0);
-    --aomi-ink-hover: var(--aomi-cool-100);
-    --aomi-ink-text: var(--aomi-cool-950);
-    --aomi-landing-bg: var(--aomi-cool-950);
-    --aomi-landing-text: var(--aomi-cool-50);
-    --aomi-landing-muted: var(--aomi-cool-400);
-    --aomi-landing-border: var(--aomi-cool-800);
-
-    --aomi-glass-bg: rgba(13, 13, 15, 0.55);
-    --aomi-glass-border: rgba(255, 255, 255, 0.12);
-    --aomi-glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
-
-    --aomi-chat-bg: var(--aomi-cool-950);
-    --aomi-chat-bubble-user: var(--aomi-cool-800);
-    --aomi-chat-bubble-user-text: var(--aomi-cool-50);
+    --aomi-chat-bg: var(--aomi-bg);
+    --aomi-chat-bubble-user: var(--aomi-surface-2);
+    --aomi-chat-bubble-user-text: var(--aomi-text);
     --aomi-chat-bubble-agent: transparent;
-    --aomi-chat-bubble-agent-text: var(--aomi-cool-50);
-    --aomi-chat-composer-bg: var(--aomi-cool-800);
-    --aomi-welcome-title: #d4d4d8; /* cool-300 */
-    --aomi-welcome-subtitle: #a1a1aa; /* cool-400 */
+    --aomi-chat-bubble-agent-text: var(--aomi-text);
+    --aomi-chat-composer-bg: var(--aomi-surface-2);
+    --aomi-welcome-title: var(--aomi-text);
+    --aomi-welcome-subtitle: var(--aomi-text-muted);
+    --aomi-ink: var(--aomi-primary);
+    --aomi-ink-hover: var(--aomi-primary-hover);
+    --aomi-ink-text: var(--aomi-text-on-brand);
+    --aomi-landing-bg: var(--aomi-bg);
+    --aomi-landing-text: var(--aomi-text);
+    --aomi-landing-muted: var(--aomi-text-muted);
+    --aomi-landing-border: var(--aomi-border);
+    --aomi-composer-bg: var(--aomi-surface);
+    --aomi-composer-border: var(--aomi-border);
   }
 }

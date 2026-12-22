@@ -11,11 +11,11 @@ const cardVariants = cva(
         glass:
           "bg-[var(--aomi-glass-bg)] border border-[var(--aomi-glass-border)] backdrop-blur-glass shadow-glass",
         outline: "bg-transparent border border-[var(--aomi-border-strong)]",
-        // Landing surfaces — flat (no shadow), cool/sky-tinted fills.
-        flat: "bg-cool-0 border border-landing-border",
+        // Landing surfaces — flat (no shadow), plain and tinted fills.
+        flat: "bg-surface border border-landing-border",
         tinted: "bg-card-tinted",
         // Decorative pink pop — marketing tiles only, never stateful surfaces.
-        "tinted-pink": "bg-pink-100",
+        "tinted-pink": "bg-pink-100 dark:bg-pink-900",
       },
       padding: {
         none: "p-0",
@@ -29,7 +29,7 @@ const cardVariants = cva(
         "2xl": "rounded-2xl",
       },
     },
-    defaultVariants: { variant: "solid", padding: "md", radius: "xl" },
+    defaultVariants: { variant: "solid", padding: "md", radius: "lg" },
   },
 );
 

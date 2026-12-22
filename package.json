@@ -1,6 +1,6 @@
 {
   "name": "@aomi-labs/design",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Aomi design system — tokens and core React components for the agentic on-chain UX.",
   "license": "MIT",
   "type": "module",

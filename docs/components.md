@@ -28,8 +28,8 @@ The signature Aomi control — a fully-rounded pill, near-black "ink" primary by
 | Variant | Use when |
 |---------|----------|
 | `primary` | The main action on a surface (near-black ink fill, flat) |
-| `accent` | A secondary but still prominent action (sky accent fill, on-brand text) |
-| `glass` | Hero / landing surfaces — the translucent frosted treatment |
+| `accent` | A secondary but still prominent action (cobalt or cyan fill, on-brand text) |
+| `glass` | Reserve glass for floating menus |
 | `outline` | Lower-emphasis actions that still need an edge |
 | `ghost` | Tertiary actions, toolbar buttons |
 | `connect` | Wallet-connect affordance — dashed-border pill |
@@ -44,7 +44,7 @@ Default, hover (color shift + lift on glass), active (`translate-y-px`), focus-v
 Native `<button>` semantics. Focus ring is keyboard-only (`focus-visible`). Loading sets `aria-busy`. For icon-only buttons (`size="icon"`), pass an `aria-label`.
 
 ```tsx
-<Button variant="glass" size="lg">I'm a human</Button>
+<Button variant="primary" size="lg">I'm a human</Button>
 <Button variant="primary" loading>Signing…</Button>
 <Button size="icon" aria-label="Refresh"><RefreshIcon /></Button>
 ```
@@ -79,16 +79,16 @@ A container surface plus composable sub-parts. Flat by default — depth comes f
 
 | Prop | Type | Default | Description |
 |------|------|---------|-------------|
-| `variant` | `solid \| glass \| outline \| flat \| tinted \| tinted-pink` | `solid` | Surface treatment (`flat` = cool/white hairline, `tinted` = sky fill, `tinted-pink` = decorative pink-100 fill for marketing tiles) |
+| `variant` | `solid \| glass \| outline \| flat \| tinted \| tinted-pink` | `solid` | Surface treatment (`flat` = flat with a hairline, `tinted` = pale blue fill, `tinted-pink` = decorative pink-100 fill for marketing tiles) |
 | `padding` | `none \| sm \| md \| lg` | `md` | Inner padding |
-| `radius` | `lg \| xl \| 2xl` | `xl` | Corner radius (`2xl` = 32px landing cards) |
+| `radius` | `lg \| xl \| 2xl` | `lg` | 16px cards, `xl` for 24px shells |
 
 ### Sub-components
 
 `CardHeader`, `CardTitle` (PT Serif), `CardDescription`, `CardContent`, `CardFooter` — all optional, compose as needed.
 
 ```tsx
-<Card variant="glass">
+<Card>
   <CardHeader>
     <CardTitle>Rebalance my portfolio</CardTitle>
     <CardDescription>One prompt away from action.</CardDescription>

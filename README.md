@@ -19,17 +19,34 @@ For video, the brand (voice, type, colour, title card, subtitles, outro, music, 
 
 ## Brand foundations
 
-| Token | Value | Use |
-|-------|-------|-----|
-| Primary (ink) | `#09090B` | Primary actions — near-black, flat |
-| Accent (sky) | `#5288C2` | Interactive accent — selected states, focus, links, accent CTAs |
-| Surface | `#FFFFFF` | Cool, pure-white light-mode background |
-| Pink (rosy) | `#DF5D90` | Decorative brand pop — charts, badges, marketing tiles |
-| Display font | PT Serif | Headings, hero copy |
-| Body font | Geist | UI text, body |
-| Mono font | Geist Mono | Code, addresses, hashes |
+The [Design Atlas](https://aomi-design-atlas.zhangyixin319.chatgpt.site/) has two layers.
 
-The look is **cool, flat, and editorial**: fully-rounded pill controls, a near-black "ink" primary, a sky-blue interactive accent with rosy-pink decorative pops, large radii, and a cool/pure-white surface (the [aomi.dev](https://aomi.dev) landing look — matched against the live portal chat). The conversational surface is deliberately **monochrome** (a clean black-and-white chat), so brand color stays reserved for actions and accents. The lilac ramp is retired — sky replaced it as the accent family.
+**Illustration** belongs in a landing hero, permission introduction, launch image or video. Put a luminous pearl against an impossible horizon. Use fine lace, silk and chrome to show scale. Leave clear space around text and the logo.
+
+**Product UI** keeps its existing density. Use flat surfaces, pill controls, 16px cards and 24px shells. Only a floating menu may use glass, on its own surface. Keep paper grain away from text. In a chat row, use a row-height Phosphor Regular icon from the widget catalog and a visible state label. Remove decoration that conveys no information. Stop motion at review and honor reduced motion.
+
+| Color | Use |
+|---|---|
+| Ink `#1C171D` and paper `#FAF6EE` | Text and primary action on a paper page with white cards. Reverse on dark panels. |
+| Cobalt `#233D69` | Light-mode logo, links and focus. Cobalt replaces the July sky accent. Keep selected rows pale blue. |
+| Blue `#416CA3` and cyan `#82B5D1` | Blue gives illustrations depth. Cyan is decorative in light mode and the interactive accent in dark mode. |
+| Pearl `#F4E3D9`, blush `#E6B7AE` and coral `#E87868` | Warm highlights. Save coral for one event. Use separate, labeled success, warning and danger states. |
+
+Keep the [mark](assets/README.md#logo) and wordmark cobalt on light, paper on dark. Preserve the paths and the Source Serif 4 Semibold lockup. Never use black or place the logo on a sphere or ring.
+
+Set headlines and the person’s own request in PT Serif. Use Geist for instructions and controls. Set amounts, hashes, addresses, fees and times in Geist Mono.
+
+### Geometry
+
+| Form | Meaning |
+|---|---|
+| Pearl | The person’s intent |
+| Thread | A route |
+| Orbit | Work in progress |
+| Veil | Permission |
+| Ripple | Submitted |
+| Horizon | The estimate and the minimum |
+| Broken thread | Interrupted |
 
 ## Install
 
@@ -63,11 +80,11 @@ import { Button, Card, CardTitle, CardDescription, Input } from "@aomi-labs/desi
 
 export function Example() {
   return (
-    <Card variant="glass">
+    <Card>
       <CardTitle>Rebalance my portfolio</CardTitle>
       <CardDescription>One prompt away from action.</CardDescription>
       <Input placeholder="Ask Aomi anything…" />
-      <Button variant="glass">I'm a human</Button>
+      <Button>I'm a human</Button>
     </Card>
   );
 }
