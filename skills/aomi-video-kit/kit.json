@@ -1,6 +1,6 @@
 {
   "name": "aomi-video-kit",
-  "version": 1,
+  "version": 2,
   "frame": { "width": 1920, "height": 1080, "fps": 30 },
 
   "voice": {
@@ -27,24 +27,26 @@
   },
 
   "colors": {
-    "ink": "#09090b",
-    "paper": "#fcf7f6",
+    "ink": "#1c171d",
+    "paper": "#faf6ee",
     "white": "#ffffff",
-    "sky": "#5288c2",
-    "sky-deep": "#416cac",
-    "sky-400": "#7facd6",
-    "sky-300": "#aecbe8",
-    "rose": "#df5d90",
-    "cool-100": "#f4f4f5",
-    "cool-200": "#e4e4e7",
-    "cool-300": "#d4d4d8",
-    "cool-400": "#a1a1aa",
-    "cool-500": "#71717a",
-    "cool-600": "#52525b",
-    "cool-700": "#3f3f46",
-    "success": "#2e9e6b",
-    "warning": "#d9982b",
-    "danger": "#d2495b"
+    "sky": "#233d69",
+    "sky-deep": "#233d69",
+    "sky-400": "#416ca3",
+    "sky-300": "#82b5d1",
+    "rose": "#e87868",
+    "pearl": "#f4e3d9",
+    "blush": "#e6b7ae",
+    "cool-100": "#f0e8e0",
+    "cool-200": "#d9d5cf",
+    "cool-300": "#c6bfb8",
+    "cool-400": "#c4b8b8",
+    "cool-500": "#5c5257",
+    "cool-600": "#544b51",
+    "cool-700": "#4a4758",
+    "success": "#146344",
+    "warning": "#804a08",
+    "danger": "#9f2d43"
   },
 
   "title": { "seconds": 3.4, "eyebrow": "Aomi Labs" },

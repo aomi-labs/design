@@ -13,7 +13,7 @@ Do not freeze these values into the skill. The repository can evolve.
 
 ## Character
 
-Aomi's current language is bright, cool, editorial, and technically precise. Use white or cool-light space, near-black ink, restrained borders, and a few purposeful accents. Sky blue (the accent), rosy pink (the decorative pop), and partner colors can provide contrast without turning the entire film into one hue. The lilac ramp is retired — do not introduce it in new work.
+Use ink on paper and cobalt for the mark, wordmark and interactive accents. On dark grounds use a paper lockup and cyan for interaction. Keep the mark clear of spheres and orbits. Reserve coral and blush for illustration. Give each outcome a label and its status color. The video kit retains the names `--sky` for cobalt and `--rose` for decorative coral.
 
 Use PT Serif for consequential claims, Geist for interface and explanatory text, Geist Mono for traces, labels, addresses, and execution detail, and Source Serif 4 for the Aomi wordmark when those fonts are available.
 

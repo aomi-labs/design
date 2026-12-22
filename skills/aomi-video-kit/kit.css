@@ -5,11 +5,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:wght@600;700&display=swap');
 
 :root {
-  --ink: #09090b; --paper: #fcf7f6; --white: #ffffff;
-  --sky: #5288c2; --sky-deep: #416cac; --sky-400: #7facd6; --sky-300: #aecbe8;
-  --rose: #df5d90;
-  --cool-100: #f4f4f5; --cool-200: #e4e4e7; --cool-300: #d4d4d8; --cool-400: #a1a1aa; --cool-500: #71717a; --cool-600: #52525b; --cool-700: #3f3f46;
-  --success: #2e9e6b; --warning: #d9982b; --danger: #d2495b;
+  --ink: #1c171d; --paper: #faf6ee; --white: #ffffff;
+  --sky: #233d69; --sky-deep: #233d69; --sky-400: #416ca3; --sky-300: #82b5d1;
+  --rose: #e87868; --pearl: #f4e3d9; --blush: #e6b7ae;
+  --cool-100: #f0e8e0; --cool-200: #d9d5cf; --cool-300: #c6bfb8; --cool-400: #c4b8b8; --cool-500: #5c5257; --cool-600: #544b51; --cool-700: #4a4758;
+  --success: #146344; --warning: #804a08; --danger: #9f2d43;
   --muted: var(--cool-500);
   --font-display: 'PT Serif', ui-serif, Georgia, serif;
   --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
@@ -23,14 +23,14 @@ html, body { margin: 0; background: var(--paper); }
   background-image: linear-gradient(var(--cool-200) 1px, transparent 1px), linear-gradient(90deg, var(--cool-200) 1px, transparent 1px);
   background-size: 60px 60px; background-position: -1px -1px; }
 .aomi-stage::before { content: ''; position: absolute; inset: 0; pointer-events: none;
-  background: radial-gradient(ellipse at 50% 45%, rgba(252,247,246,.55), rgba(252,247,246,.92) 75%); }
+  background: radial-gradient(ellipse at 50% 45%, rgba(250,246,238,.55), rgba(250,246,238,.92) 75%); }
 .aomi-stage.plain { background-image: none; } .aomi-stage.plain::before { display: none; }
 body.fit .aomi-stage { transform-origin: 0 0; }
 
-/* title card: eyebrow with a sky dot, serif headline, one-line subtitle */
+/* title card: eyebrow with a coral dot, serif headline, one-line subtitle */
 .aomi-title { position: absolute; left: 160px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; opacity: 0; pointer-events: none; }
 .aomi-title .eyebrow { font: 500 22px var(--font-mono); letter-spacing: .18em; text-transform: uppercase; color: var(--sky-deep); margin-bottom: 22px; display: flex; align-items: center; gap: 14px; }
-.aomi-title .eyebrow i { width: 11px; height: 11px; border-radius: 50%; background: var(--sky); }
+.aomi-title .eyebrow i { width: 11px; height: 11px; border-radius: 50%; background: var(--rose); }
 .aomi-title h1 { margin: 0; font: 700 104px/1 var(--font-display); letter-spacing: -.025em; color: var(--ink); max-width: 1500px; }
 .aomi-title p { margin: 22px 0 0; font: 400 36px/1.35 var(--font-sans); color: var(--muted); max-width: 1300px; }
 
@@ -40,18 +40,25 @@ body.fit .aomi-stage { transform-origin: 0 0; }
 
 /* labels pinned to things */
 .aomi-label { font: 500 17px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); white-space: nowrap; }
-.aomi-label.sky { color: var(--sky-deep); } .aomi-label.rose { color: var(--rose); }
-.aomi-label.zone { font: 600 21px var(--font-mono); letter-spacing: .16em; background: rgba(252,247,246,.88); padding: 7px 16px; border: 1.5px dashed rgba(9,9,11,.45); border-radius: 999px; }
+.aomi-label.sky { color: var(--sky-deep); } .aomi-label.rose { color: var(--danger); }
+.aomi-label.zone { font: 600 21px var(--font-mono); letter-spacing: .16em; background: rgba(250,246,238,.88); padding: 7px 16px; border: 1.5px dashed rgba(28,23,29,.45); border-radius: 999px; }
 
 /* subtitles: white Geist on a dark box, bottom centre. Keep key UI out of the bottom 120 px. */
 .aomi-sub { position: absolute; left: 50%; bottom: 34px; transform: translateX(-50%); max-width: 1600px; text-align: center; z-index: 5;
-  font: 500 34px/1.3 var(--font-sans); color: var(--white); background: rgba(9,9,11,.82); padding: 10px 24px; border-radius: 10px; opacity: 0; white-space: nowrap; pointer-events: none; }
+  font: 500 34px/1.3 var(--font-sans); color: var(--white); background: rgba(28,23,29,.82); padding: 10px 24px; border-radius: 10px; opacity: 0; white-space: nowrap; pointer-events: none; }
 
 /* outro: paper veil, then the mark + wordmark, a one-line title, the link */
-.aomi-veil { position: absolute; inset: 0; background: var(--paper); opacity: 0; pointer-events: none; }
+/* The horizon stays below the lockup throughout the fade. */
+.aomi-veil {
+  position: absolute; inset: 0; opacity: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 104% 39% at 50% 123%, var(--sky) 61%, var(--sky-400) 79%, var(--sky-300) 94%, var(--white) 99%, transparent 100%),
+    radial-gradient(ellipse 82% 32% at 32% 100%, var(--blush), var(--pearl) 48%, transparent 90%),
+    var(--paper);
+}
 .aomi-outro { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; opacity: 0; pointer-events: none; }
 .aomi-outro .lock { display: flex; align-items: center; gap: 44px; }
 .aomi-outro .lock svg { width: 128px; height: 128px; display: block; }
-.aomi-outro .wm { font: 600 128px/1 var(--font-wordmark); letter-spacing: -.02em; color: var(--ink); }
+.aomi-outro .wm { font: 600 128px/1 var(--font-wordmark); letter-spacing: -.02em; color: var(--sky); }
 .aomi-outro .t { font: italic 400 42px var(--font-display); color: var(--ink); margin-top: 44px; opacity: 0; }
 .aomi-outro .l { font: 500 22px var(--font-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-top: 26px; opacity: 0; }
